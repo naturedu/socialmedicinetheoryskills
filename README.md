@@ -1,10 +1,20 @@
-# 社会医学与卫生事业管理 · 理论大师
+# 社医卫管理论库 · Social Medicine Theory Skills
 
-**100 张研究卡片，12 个主题，6 组比较案例。** 从一个卫生管理问题出发，判断引入理论能多解释什么、要找哪些证据、证据到手后能改变哪项决定。
+**写论文、写标书，选个理论还要检索半天？** 输入一个卫生管理问题，直接查看理论的适用性、必要性、来源与作者。顺着同一张卡片查既往论文、选取证方法，切换论文论证和科研标书示例。
 
-[分类选用表](references/topics.md) · [001–100 编号总表](references/catalog.md) · [案例与工作表](references/cases.md) · [下载离线检索页](https://github.com/naturedu/socialmedicinetheroyskills/releases/download/v1.0.0/atlas.html) · [下载技能包](https://github.com/naturedu/socialmedicinetheroyskills/releases/download/v1.0.0/socialmedicinetheroyskills.zip)
+**[打开在线理论库](https://naturedu.github.io/socialmedicinetheoryskills/)**　·　[下载离线 HTML](https://github.com/naturedu/socialmedicinetheoryskills/releases/latest/download/atlas.html)　·　[下载完整技能包](https://github.com/naturedu/socialmedicinetheoryskills/releases/latest/download/socialmedicinetheoryskills.zip)
 
-> **特别致谢**　感谢杭州师范大学公共管理学院孙涛老师（微信公众号：朵与湛的爸爸）。
+**作者**　杜思娴（[华中科技大学医药卫生管理学院](https://zsb.hust.edu.cn/yxzy/yywsglxy.htm)）　孙涛（[杭州师范大学公共管理学院](https://ggxy.hznu.edu.cn/c/2025-03-07/3055575.shtml)）
+
+特别感谢杭州师范大学公共管理学院孙涛老师（微信公众号：朵与湛的爸爸）。
+
+[分类选用表](references/topics.md) · [001–100 编号总表](references/catalog.md) · [6 组案例与工作表](references/cases.md) · [资料与署名](references/sources.md)
+
+## 选定一个理论，接着看研究怎么做
+
+例如打开 [003 行为改变轮](https://naturedu.github.io/socialmedicinetheoryskills/#t/003)，先区分家长没看懂预约、无法请假和仍有顾虑。页面同时给出理论文献、既往研究、访谈与准实验设计，以及两段不同用途的写作示例。也可以[直接对比 003 与 010](https://naturedu.github.io/socialmedicinetheoryskills/#t/003/010)，判断问题出在一次行动的障碍还是长期动机。
+
+本版随附杜思娴的 **socialmedicineskills 完整公开技能包**。网页可查 196 张学习卡、26 篇实证导读、94 条文献线索和 870 条博士论文题录。不同目录可能有重复。每个理论条目关联两张方法卡和一篇供选题或方法借鉴的既往研究。
 
 ## 同样是签约增加、履约减少，管理者该先改哪一步？
 
@@ -12,7 +22,7 @@
 
 | 观察到的差异 | 引入理论的必要性 | 有证据支持后可以试什么 |
 | --- | --- | --- |
-| 计酬权重改变，团队工时也转向新签约 | [023 委托—代理理论](references/cards/023.md) 能解释为何易计数的任务挤占难核实的服务。 | 抽核随访真实性，试行兼顾连续服务的考核，观察老居民到期完成率。 |
+| 计酬权重改变，团队工时也转向新签约 | [023 委托—代理理论](references/cards/023.md) 能解释为何易计数的任务挤占难核实的服务。 | 抽核随访真实性，试行兼顾连续服务的考核，观察已签约居民到期完成率。 |
 | 个人计酬没变，县、乡、团队却逐级提高目标 | [071 压力型体制理论](references/cards/071.md) 追问压力如何沿层级传递。 | 比对各级责任书，检查重复目标，观察考核前后的服务波动。 |
 | 同样的规则下，难以联系的居民总被排在最后 | [073 街头官僚理论](references/cards/073.md) 关注一线人员如何在时间不足时分配服务。 | 保留二次联系时段，比较不同群体的完成率差距和额外工时。 |
 
@@ -37,28 +47,31 @@
 
 **分析层次**覆盖个体、团队、组织、组织间、政策和社会。每张卡可跨层，主主题只计一次。
 
-**条目类型**按本库采用的版本分成 44 个理论、30 个视角、12 个框架、5 个模型、5 个研究领域、3 种实践方法和 1 个待辨析条目。保留原编号和原中文题名，便于与原清单对照。
+**条目类型**按本库采用的版本分成 44 个理论、30 个视角、12 个框架、5 个模型、5 个研究领域、3 种实践方法和 1 个待辨析条目。保留原编号，统一明显的错别字与标点，便于与原清单对照。
 
 ## 怎样使用
 
 **直接阅读。** 在[分类选用表](references/topics.md)中，每一行都列有“何时需要它”和“可采取的行动与评价”。点卡名可读卫生场景、核心机制、观察与取证、竞争解释、关联条目以及文献线索。
 
-**离线检索。** 下载 [atlas.html](https://github.com/naturedu/socialmedicinetheroyskills/releases/download/v1.0.0/atlas.html)，用浏览器打开。输入 `003 010 098`、`SCCT` 或 `家庭医生 履约`，可按主题、层次和类型交叉筛选。点击“开始对比”选择第二张卡，展开“同类理论怎么选”查看同主题的区别。检索与对比在本地运行，访问文献链接时才需要联网。
+**离线检索。** 下载 [atlas.html](https://github.com/naturedu/socialmedicinetheoryskills/releases/latest/download/atlas.html)，用浏览器打开。输入 `003 010 098`、`SCCT` 或 `家庭医生 履约`，可按主题、层次和类型交叉筛选。点击“对比理论”选择第二张卡，展开“同类理论怎么选”查看同主题的区别。检索与对比在本地运行，访问文献链接时才需要联网。
 
-**在 Codex 中安装。** 采用默认个人技能目录时，在终端运行下方命令。也可以下载并解压技能包，将其中的 `socialmedicinetheroyskills` 整个文件夹放入技能目录，确保下一层就是 [SKILL.md](SKILL.md)。安装后新开会话使用。
+**在 Codex 中安装。** 采用默认个人技能目录时，在终端运行下方命令。也可以下载并解压技能包，将其中的 `socialmedicinetheoryskills` 整个文件夹放入技能目录，确保下一层就是 [SKILL.md](SKILL.md)。安装后新开会话使用。旧版用户可保留下载包中的兼容入口。原社医卫管技能随包存放在 assets 中，检索时只读访问。
 
 ```sh
-git clone https://github.com/naturedu/socialmedicinetheroyskills.git "$HOME/.codex/skills/socialmedicinetheroyskills"
+git clone https://github.com/naturedu/socialmedicinetheoryskills.git "$HOME/.codex/skills/socialmedicinetheoryskills"
 ```
 
-> 用 $socialmedicinetheroyskills 帮我选理论。某县家庭医生签约率增加，但老居民随访减少。手里有三级责任书、月报和访谈，无法取得个人奖金。哪个解释最值得先查？请给出会推翻它的证据和能试行的管理措施。
+> 用 $socialmedicinetheoryskills 帮我选理论。某县家庭医生签约率增加，但已签约居民随访减少。手里有三级责任书、月报和访谈，无法取得个人奖金。哪个解释最值得先查？请给出会推翻它的证据和能试行的管理措施。
 
-> 用 $socialmedicinetheroyskills 比较 003、010 和 098。我的问题是居民在积分奖励取消后为何不再参加慢病随访，请指出只发一次问卷能回答什么。
+> 用 $socialmedicinetheoryskills 比较 003、010 和 098。我的问题是居民在积分奖励取消后为何不再参加慢病随访，请指出只发一次问卷能回答什么。
 
 **在命令行查询。** 进入仓库目录后运行，使用 Python 3.9 及以上版本，无需另装依赖。Windows 可用 `py -3 -X utf8` 代替 `python3`。
 
 ```sh
-python3 scripts/lookup.py 004 053 --full
+python3 scripts/lookup.py 004 053 --packet
+python3 scripts/lookup.py --library papers 家庭医生
+python3 scripts/lookup.py --library degrees 长期护理
+python3 scripts/lookup.py --manual 双重差分
 python3 scripts/lookup.py 复诊 提交
 python3 scripts/lookup.py --group I --level 组织 --type 框架 --json
 ```

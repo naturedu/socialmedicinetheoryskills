@@ -1,6 +1,6 @@
 ---
-name: socialmedicinetheroyskills
-description: 社会医学与卫生事业管理的理论选用助手。按 001–100、理论名或卫生服务问题查卡，判断引入理论的必要性与实用性，比较竞争解释，设计可观察的研究命题、访谈提纲和管理试点。适用于卫生政策、医院管理、健康行为、社区照护与数字健康的理论选型和审稿。
+name: socialmedicinetheoryskills
+description: 社会医学与卫生事业管理的理论选用助手。按 001–100、理论名或卫生服务问题查卡，调用 socialmedicineskills 公开方法与论文库，判断引入理论的必要性与实用性，比较竞争解释，结合出处与既往论文设计研究、撰写论文与科研标书。适用于卫生政策、医院管理、健康行为、社区照护与数字健康的理论选型和审稿。
 ---
 
 # 社会医学与卫生事业管理 · 理论大师
@@ -29,6 +29,26 @@ description: 社会医学与卫生事业管理的理论选用助手。按 001–
 python3 scripts/lookup.py 023 071 073 --full
 python3 scripts/lookup.py 家庭医生 履约
 python3 scripts/lookup.py --group I --level 组织 --type 框架
+```
+
+## 为论文和科研标书调取资料
+
+选定理论后，在本技能目录运行 `python3 scripts/lookup.py 003 --packet`，将 003 换成实际编号。也可一次传入多个编号，或追加 `--json`。不具备脚本环境时，直接读对应卡的“关联实证与写作”部分。用户只问术语、拼写或编号时可简答。
+
+- **适用性与必要性**　用研究对象、分析层次、数据条件限定适用范围。说明为什么一般解释不够，哪些观察会让你放弃这个理论。
+- **来源与作者**　引出卡上概念资料的署名、题名和链接。把文献作者、理论提出者和本知识库编者分开。首创归属不明时说明，不把综述或应用研究称为原著。
+- **既往研究与应用**　调取所关联论文的题名、作者线索、年份、出处与链接，说明哪一点可借鉴。默认只作主题或方法参照。只有核对原文后才可说论文直接应用某一理论。结合两种备选方法及其数据要求，判断哪种设计能回答问题。写论文突出理论增量和可区分的命题，写标书交代材料、比较、实施步骤和实际用途。
+
+[原技能完整公开包](assets/socialmedicineskills.zip) 已集成，按需取出相关段落。原学习库和题录可独立查询，方法条件不匹配时另选匹配项，无需把每一条资料全部列出。详见[资料来源](references/sources.md)。
+
+```sh
+python3 scripts/lookup.py 023 071 --packet
+python3 scripts/lookup.py --library cards G5 G7
+python3 scripts/lookup.py --library papers 家庭医生 --full
+python3 scripts/lookup.py --library degrees 长期护理
+python3 scripts/lookup.py --library literature L17
+python3 scripts/lookup.py --manual 双重差分
+python3 scripts/lookup.py --manual did-skill.md --full
 ```
 
 ## 判断是否需要这个理论
