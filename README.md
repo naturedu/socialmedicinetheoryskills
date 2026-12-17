@@ -1,6 +1,6 @@
 # 社医卫管理论库 · Social Medicine Theory Skills
 
-**写论文、写标书，选个理论还要检索半天？** 输入一个卫生管理问题，直接查看理论的适用性、必要性、来源与作者。顺着同一张卡片查既往论文、选取证方法，切换论文论证和科研标书示例。
+**写论文、写标书，选个理论还要检索半天？** 输入一个卫生管理问题，直接查看理论的适用性、必要性、来源与作者。在同一张卡片里查阅既往论文、选择研究方法，还可以切换查看论文和科研标书的写作示例。
 
 **[打开在线理论库](https://naturedu.github.io/socialmedicinetheoryskills/)**　·　[下载离线 HTML](https://github.com/naturedu/socialmedicinetheoryskills/releases/latest/download/atlas.html)　·　[下载完整技能包](https://github.com/naturedu/socialmedicinetheoryskills/releases/latest/download/socialmedicinetheoryskills.zip)
 
@@ -55,7 +55,7 @@
 
 **离线检索。** 下载 [atlas.html](https://github.com/naturedu/socialmedicinetheoryskills/releases/latest/download/atlas.html)，用浏览器打开。输入 `003 010 098`、`SCCT` 或 `家庭医生 履约`，可按主题、层次和类型交叉筛选。点击“对比理论”选择第二张卡，展开“同类理论怎么选”查看同主题的区别。检索与对比在本地运行，访问文献链接时才需要联网。
 
-**在 Codex 中安装。** 采用默认个人技能目录时，在终端运行下方命令。也可以下载并解压技能包，将其中的 `socialmedicinetheoryskills` 整个文件夹放入技能目录，确保下一层就是 [SKILL.md](SKILL.md)。安装后新开会话使用。旧版用户可保留下载包中的兼容入口。原社医卫管技能随包存放在 assets 中，检索时只读访问。
+**在 Codex 中安装。** 采用默认个人技能目录时，在终端运行下方命令。也可以下载并解压技能包，将其中的 `socialmedicinetheoryskills` 整个文件夹放入技能目录，确保下一层就是 [SKILL.md](SKILL.md)。安装后新开会话使用。如果还要使用旧调用名，请把完整技能包中的两个文件夹并排放入技能目录。原社医卫管技能随包存放在 assets 中，检索时只读访问。
 
 ```sh
 git clone https://github.com/naturedu/socialmedicinetheoryskills.git "$HOME/.codex/skills/socialmedicinetheoryskills"
