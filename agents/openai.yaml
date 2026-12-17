@@ -1,0 +1,4 @@
+interface:
+  display_name: "社会医学与卫生事业管理 · 理论大师"
+  short_description: "按卫生管理问题检索百张研究卡片，比较理论机制、观测指标与竞争解释"
+  default_prompt: "用 $socialmedicinetheroyskills 帮我解释为什么家庭医生签约人数增加，到期随访完成率却下降，比较备选理论并提出可区分它们的研究设计。"

@@ -1,0 +1,2275 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>社会医学与卫生事业管理 · 理论大师</title>
+<style>
+:root {
+  --paper:#f8f7f2; --white:#fffefa; --ink:#173e40; --muted:#526c6d; --rule:#d7dfda;
+  --teal:#1c6461; --tint:#e6f0ec; --rust:#95441f; --sand:#fbf0e3;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+  font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif; color:var(--ink);
+  background:var(--paper); font-size:16px; line-height:1.65;
+}
+* { box-sizing:border-box }
+body,h1,h2,h3,p,ul { margin:0 }
+body { height:100vh; height:100dvh; display:flex; flex-direction:column }
+[hidden] { display:none!important }
+button,select,input { font:inherit; color:inherit; border:1px solid var(--rule); border-radius:7px; background:var(--white); min-width:0 }
+button,select { cursor:pointer }
+button { min-height:36px; padding:5px 12px; font-size:.88rem; font-weight:550; line-height:1.45 }
+button:hover { border-color:var(--teal); background:var(--tint) }
+button:disabled { cursor:default; color:var(--muted); opacity:.7 }
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible { outline:3px solid #b85a25; outline-offset:2px }
+a { color:var(--teal); text-decoration-thickness:1px; text-underline-offset:4px }
+svg { display:block; flex:none }
+.mast { border-top:4px solid var(--ink); border-bottom:1px solid var(--rule); background:var(--white) }
+.brand,.layout { width:min(100%,1640px); margin-inline:auto }
+.brand { display:flex; gap:14px; align-items:center; padding:18px clamp(18px,3vw,52px) }
+.emblem { width:40px; height:40px; color:var(--teal) }
+h1 { font-family:var(--serif); font-size:clamp(1.1rem,2vw,1.55rem); letter-spacing:.035em; line-height:1.4 }
+h1 span { color:var(--rust); white-space:nowrap }
+.edition { margin-left:auto; font-size:.82rem; color:var(--muted); white-space:nowrap }
+.layout { display:grid; grid-template-columns:clamp(310px,25vw,370px) minmax(0,1fr); flex:1; min-height:0 }
+aside { min-height:0; display:flex; flex-direction:column; padding:22px 17px 0 clamp(18px,2.35vw,40px); border-right:1px solid var(--rule); background:#f2f4ef }
+.bar,.tools,.results,.control { display:flex; justify-content:space-between; align-items:center; gap:8px }
+.bar h2 { font-size:1.03rem; font-weight:700 }
+.quiet { color:var(--teal); border:none; background:transparent; padding:4px 6px; font-weight:500 }
+.search { display:flex; align-items:center; gap:8px; margin:10px 0; border:1px solid #b4c8c2; border-radius:8px; background:var(--white); padding:0 11px }
+.search:focus-within { outline:2px solid var(--teal); outline-offset:1px }
+input[type=search] { width:100%; padding:10px 0; font-size:.92rem; border:none; outline:none; background:transparent }
+input::placeholder { color:#637b78 }
+select { min-height:39px; width:100%; padding:6px 8px; font-size:.875rem }
+.filters { display:grid; grid-template-columns:1fr 1fr; gap:9px }
+#group { grid-column:1/-1 }
+.results { font-size:.79rem; color:var(--muted); padding:16px 2px 10px; border-bottom:1px solid var(--rule) }
+#list,main { overflow-y:auto; scrollbar-width:thin; scrollbar-color:#b8c8c2 transparent }
+#list { list-style:none; padding:6px 5px 26px 0; min-height:0; scroll-padding:8px }
+li { display:flex; gap:3px; align-items:center; margin:2px 0; border-radius:7px }
+li:hover { background:#e7ede8 }
+li.current { background:var(--ink); color:white }
+li.partner { background:#f6e9d8; color:#743715 }
+.pick,.pair { background:transparent; border:0; min-height:44px }
+.pick { flex:1; display:flex; align-items:baseline; text-align:left; gap:10px; padding:10px; font-weight:500; font-size:.91rem; overflow-wrap:anywhere }
+.num { white-space:nowrap; flex:none; font:500 .78rem/1.5 ui-monospace,Consolas,monospace; letter-spacing:.035em; color:var(--muted) }
+.current .num { color:#c9e9de }
+.pair { font-size:1.1rem; padding:0; min-width:34px }
+.pair:hover,.pick:hover { background:rgba(35,97,93,.07) }
+.current button:hover { background:rgba(255,255,255,.12) }
+.current button:focus-visible { outline-offset:-3px; outline-color:#ffcb90 }
+.empty { display:block; padding:18px 10px; color:var(--muted); font-size:.91rem }
+main { padding:24px clamp(22px,3.5vw,62px) 40px; min-width:0 }
+article { max-width:1060px; margin:auto }
+.tools { flex-wrap:wrap; gap:10px; margin-bottom:20px }
+.tool-note { font-size:.835rem; color:var(--muted) }
+.control { margin-left:auto }
+.primary { background:var(--teal); color:white; border-color:var(--teal) }
+.primary:hover { background:var(--ink) }
+.notice { color:var(--rust); background:var(--sand); padding:10px 14px; border-radius:6px; margin-bottom:18px; font-size:.9rem }
+.band { display:grid; gap:clamp(14px,2vw,32px); grid-template-columns:minmax(0,1fr); overflow-wrap:anywhere }
+.double .band { grid-template-columns:repeat(2,minmax(0,1fr)) }
+.double .band>div+div { border-left:1px solid var(--rule); padding-left:clamp(12px,2vw,30px) }
+.head { padding:0 0 21px; border-bottom:2px solid var(--ink) }
+.kicker,.meta,.tags { display:flex; align-items:center; flex-wrap:wrap; gap:8px; color:var(--muted); font-size:.84rem }
+.kicker { color:var(--teal); font-weight:650; letter-spacing:.035em }
+.badge { padding:3px 8px; background:var(--tint); color:var(--teal); border-radius:4px; font:bold .86rem/1.5 ui-monospace,Consolas,monospace }
+.double .head>div+div .badge { background:var(--sand); color:var(--rust) }
+.head h2 { margin:8px 0 5px; font-family:var(--serif); font-size:clamp(1.7rem,2.6vw,2.4rem); line-height:1.38 }
+.double h2 { font-size:clamp(1.3rem,2vw,1.75rem) }
+.en { color:var(--muted); line-height:1.4; font:normal 1.04rem/1.4 Georgia,serif }
+.meta { margin-top:12px; gap:6px 14px }
+.kind { font-weight:700; color:var(--rust) }
+.tags { margin-top:5px; line-height:1.55 }
+.body { padding:17px 0; border-bottom:1px solid var(--rule) }
+.body p { font-size:1rem; line-height:1.85; text-wrap:pretty }
+h3 { font-size:.94rem; letter-spacing:.05em; margin-bottom:5px; color:var(--teal) }
+.accent { background:var(--tint); border-radius:8px; border:0; padding:16px 20px; margin:14px 0 }
+.accent.need { background:var(--sand) }
+.need h3 { color:var(--rust) }
+.accent h3 { font-size:1.01rem }
+.question { border-top:1px solid var(--rule) }
+.question p { font:600 1.13rem/1.72 var(--serif) }
+.source p,.fineprint { color:var(--muted); font-size:.88rem; line-height:1.65 }
+.source a { display:inline-block; margin-top:6px; font-size:.88rem }
+.links { display:flex; flex-wrap:wrap; gap:7px }
+.links button { text-align:left; color:var(--teal); font-weight:500; overflow-wrap:anywhere }
+.fineprint { padding-top:16px }
+details { color:var(--ink); border-bottom:1px solid var(--rule); margin:0 0 17px; padding-bottom:10px; font-size:.91rem }
+summary { cursor:pointer; color:var(--teal); font-weight:600 }
+#guide p { line-height:1.8; padding:8px 4px 0 }
+#guide .read { color:var(--muted) }
+.sr { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0 }
+#mobileMenu,#closeMenu { display:none }
+@media(max-width:980px) {
+  .layout { display:block }
+  .brand { padding:12px 18px; gap:9px }
+  .edition { display:none }
+  #mobileMenu,#closeMenu { display:block }
+  #mobileMenu { margin-left:auto; flex:none }
+  aside { display:none; height:100%; padding:14px 18px 0; border:none }
+  body.browsing aside { display:flex }
+  body.browsing main { display:none }
+  main { height:100%; padding:18px 22px 32px }
+  .filters { grid-template-columns:2fr 1fr 1fr }
+  #group { grid-column:auto }
+  .pick,.pair { min-height:46px }
+  .pair { min-width:44px }
+  input[type=search],select { font-size:1rem }
+}
+@media(max-width:620px) {
+  .emblem { display:none }
+  h1 { font-size:1rem }
+  .brand { padding:12px 14px }
+  .filters { grid-template-columns:1fr 1fr }
+  #group { grid-column:1/-1 }
+  main { padding:13px 16px 28px }
+  .tools { margin-bottom:14px }
+  .tool-note { font-size:.8rem }
+  .control { margin-left:0 }
+  .accent { padding:13px }
+  .double .band { gap:10px }
+  .double .band>div+div { padding-left:9px }
+  .double .body p,.double .en { font-size:.88rem; line-height:1.7 }
+  .double .kicker,.double .meta,.double .tags { font-size:.76rem }
+  .double .accent { padding:12px 8px }
+  .double .head h2 { font-size:1.18rem }
+  .double .accent h3 { font-size:.9rem; letter-spacing:0; text-wrap:balance }
+  .double .links button { padding:6px; font-size:.8rem }
+}
+@media(max-height:610px) {
+  aside { overflow:auto; padding-top:5px }
+  #list { overflow:visible }
+  .brand { padding-block:6px }
+}
+@media print {
+  body,main,.layout,body.browsing main { height:auto; display:block; overflow:visible; padding:0 }
+  aside,body.browsing aside,.tools,.notice,#mobileMenu,.related { display:none }
+  .body,.head { break-inside:avoid }
+  .brand { padding:8px 0; margin-bottom:14px }
+  .source a::after { content:" (" attr(href) ")" }
+}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="brand">
+    <svg class="emblem" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <path d="M3 7h9q8 0 8 7v21q0-6-8-6H3ZM37 7h-9q-8 0-8 7v21q0-6 8-6h9Z" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/>
+      <path d="M8 15h7M8 20h7M25 18h8M29 14v8" stroke="#a35427" stroke-width="2.1"/>
+    </svg>
+    <h1>社会医学与卫生事业管理 <span>· 理论大师</span></h1>
+    <div class="edition" id="edition"></div>
+    <button type="button" id="mobileMenu" aria-controls="catalog" aria-expanded="false">检索目录</button>
+  </div>
+</header>
+<div class="layout">
+  <aside id="catalog" aria-label="筛选和选择理论">
+    <div class="bar">
+      <h2>理论目录</h2>
+      <div class="control">
+        <button type="button" id="clear" class="quiet">清空筛选</button>
+        <button type="button" id="closeMenu">返回阅读</button>
+      </div>
+    </div>
+    <label class="search">
+      <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+      <input type="search" id="query" placeholder="编号、缩写、中英文或关键词" aria-label="检索理论，多个编号用空格或逗号分隔" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="filters">
+      <select id="group" aria-label="按主题筛选"><option value="">全部主题</option></select>
+      <select id="level" aria-label="按分析层次筛选"><option value="">全部层次</option></select>
+      <select id="type" aria-label="按类型筛选"><option value="">全部类型</option></select>
+    </div>
+    <div class="results"><span id="count" role="status"></span><span id="tip">多个编号用空格分隔</span></div>
+    <ul id="list" aria-label="检索结果"></ul>
+  </aside>
+  <main id="reader" aria-label="理论详情" tabindex="-1">
+    <article>
+      <div class="tools">
+        <p class="tool-note">研究问题均为假设示例，应用建议需结合现场证据。</p>
+        <div class="control">
+          <button type="button" id="swap" hidden>交换位置</button>
+          <button type="button" id="compare" class="primary">开始对比</button>
+        </div>
+      </div>
+      <p id="hint" class="notice" hidden></p>
+      <details id="guide"><summary id="groupTitle">主题导读</summary><div id="groupInfo"></div></details>
+      <div id="cards"></div>
+      <p class="fineprint">文献线索用于追溯概念。正式引用前请核对原文、版本与适用范围。检索和对比均可离线使用，打开来源链接时需联网。</p>
+      <p class="fineprint">特别感谢杭州师范大学公共管理学院孙涛老师（微信公众号：朵与湛的爸爸）。</p>
+      <noscript>请允许本地页面运行 JavaScript，以便检索研究卡片。</noscript>
+    </article>
+  </main>
+</div>
+<div class="sr" role="status" id="message"></div>
+<script id="data" type="application/json">[
+  {
+    "id": "001",
+    "name": "组织复杂性理论",
+    "en": "Complexity science in organizations / complex adaptive systems (CAS)",
+    "type": "视角",
+    "level": "团队、组织、组织间",
+    "tags": "复杂适应系统、涌现、反馈、自组织、急诊拥堵、床位周转",
+    "mechanism": "这里采用复杂适应系统视角。科室会按其他科室的反应调整做法，局部决策经反馈相互放大或抵消。全院可能由此形成未被任何部门事先设计的秩序。",
+    "question": "在入院人数相近的日子，为什么提前催办出院手续有时反而延长急诊候床时间？",
+    "observe": "把床位申请、保洁派单、出院和实际入床时间连成事件序列。跟班观察集中派单后各病区如何调整申报时点，比较错峰与集中申报日的排队变化。",
+    "boundary": "单凭等待时间剧烈波动不能推断涌现。若固定服务能力和到达率就能重现拥堵，应先考虑普通排队机制。",
+    "related": "028,100",
+    "source": "Plsek & Greenhalgh，The challenge of complexity in health care",
+    "url": "https://doi.org/10.1136/bmj.323.7313.625",
+    "group": "L 复杂系统、突发事件与韧性",
+    "need": "当床位数和入院量难以解释拥堵波动时，需考察各病区如何相互适应，才能解释为何局部提速会造成全院排队。",
+    "use": "若集中派单引起反复催单，可分病区试行错峰派单，同时跟踪急诊候床时间的第九十百分位数和病区延迟出院率。"
+  },
+  {
+    "id": "002",
+    "name": "行动者网络理论",
+    "en": "Actor-Network Theory (ANT)",
+    "type": "理论",
+    "level": "团队、组织、组织间",
+    "tags": "转译、征召、非人行动者、电子病历、双向转诊、系统接口",
+    "mechanism": "行动者在转译过程中界定问题、争取支持并分配角色。表单、接口和设备也会限制或改变行动。追踪这些关系如何形成、稳定和中断，有助于理解一项制度如何落地。",
+    "question": "医联体规定双向转诊后，为什么部分下转申请仍需靠电话完成？",
+    "observe": "从一张转诊单出发，跟踪申请人、接收方、必填字段和权限校验。对照成功与退回路径，记录谁补录了什么信息、在哪一步转用电话以及如何确认接收。",
+    "boundary": "只画人际网络图会漏掉技术中介。若系统关闭期间同样按熟人关系分流，还要考察既有信任与人情网络。",
+    "related": "050,091",
+    "source": "Cresswell、Worth & Sheikh，Actor-Network Theory and its role in understanding the implementation of information technology developments in healthcare",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21040575/",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "当转诊双方都愿意配合，申请仍反复退回时，追踪人和系统如何共同分配责任，才能找出电话为何成了必经环节。",
+    "use": "若退回集中在接收方才能核实的字段，试点分步填报与接收确认，跟踪一次通过率、补打电话次数和信息遗漏率。"
+  },
+  {
+    "id": "003",
+    "name": "行为改变轮理论",
+    "en": "Behaviour Change Wheel (BCW) / COM-B",
+    "type": "框架",
+    "level": "个体、团队、政策",
+    "tags": "行为改变、能力、机会、动机、疫苗接种、流动人口、干预设计、COMB、健康行为干预",
+    "mechanism": "先界定谁在何种情境下做什么，再用 COM-B 识别能力、机会和动机如何共同影响行为。根据具体障碍匹配干预功能和支持政策，实施后检查障碍是否真正改变。",
+    "question": "流动儿童家长已收到补种提醒，哪些障碍仍会妨碍他们按预约带孩子到场？",
+    "observe": "访谈未到场家庭，区分不懂流程、无法请假和顾虑风险。用分时段试点比较延长服务时间与增加说明的效果，按原预约家庭计算到场率并核实异地完成情况。",
+    "boundary": "登记缺失或跨区接种会被误算成未到场。即使延时服务有效，也要核实是否同时增加了号源。",
+    "related": "010,098",
+    "source": "Michie、van Stralen & West，The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+    "url": "https://doi.org/10.1186/1748-5908-6-42",
+    "group": "A 健康行为、动机与决策",
+    "need": "同样是收到提醒后未到场，原因可能是没看懂、没空来或仍有顾虑。区分三类障碍才能判断增加提醒是否有用。",
+    "use": "若主要障碍是请假困难，可先在部分接种点增设晚间时段，比较轮班家庭的到场率变化和每新增一次服务的成本。"
+  },
+  {
+    "id": "004",
+    "name": "情境危机传播理论(SCCT)",
+    "en": "Situational Crisis Communication Theory (SCCT)",
+    "type": "理论",
+    "level": "个体、组织",
+    "tags": "责任归因、声誉、信任修复、医院危机、数据泄露、公众沟通、舆情、危机公关",
+    "mechanism": "公众依据危机类型判断组织应负的责任，既往危机与关系声誉也会影响判断。组织应先提供保护受影响者所需的信息与支持，再根据责任归因评估不同回应策略的效果。",
+    "question": "医院发生预约信息泄露时，公众认为事故可预防的程度会怎样影响道歉与补救承诺的效果？",
+    "observe": "用虚构通报随机改变事前防护情况和回应方式，保持损害程度与保护指引一致。分别测量责任归因、愤怒和信任，比较不同防护情境下各回应组的差异。",
+    "boundary": "问卷中的好感度无法代表实际复诊。若不同责任归因下的回应效果相近，且差异主要随措辞清晰度变化，应考虑沟通质量解释。",
+    "related": "053,019",
+    "source": "Coombs，Protecting Organization Reputations During a Crisis: The Development and Application of Situational Crisis Communication Theory",
+    "url": "https://doi.org/10.1057/palgrave.crr.1550049",
+    "group": "C 健康传播、信任与互动",
+    "need": "在损害程度相同时，公众仍可能因可预防性判断不同而对同一声明反应相反，责任归因能解释这种差异。",
+    "use": "在通报演练中固定事实、保护指引与求助渠道，比较不同责任说明和补救承诺下的信息理解度、信任变化及未解疑问。"
+  },
+  {
+    "id": "005",
+    "name": "隐秩序显性化理论",
+    "en": "Hidden order / digital twin / urban governance",
+    "type": "待辨析",
+    "level": "组织间、政策",
+    "tags": "隐秩序、复杂系统、数字孪生、就医流向、基层医疗、服务规划",
+    "mechanism": "此名称的理论归属待核对。借用智慧城市研究的思路，可暂将显性化定义为通过多源记录与建模，识别人群流动、设施布局和制度约束共同形成的稳定模式，再向一线人员求证。",
+    "question": "社区居民反复跨片区就医，能否从出行路线与接诊时段中识别行政服务区未体现的就医圈？",
+    "observe": "按居住网格汇总去标识化的就诊流向，叠加公交时刻与开诊时间。在另一季度检验边界是否稳定，再用居民访谈和未就医者调查检查遗漏。",
+    "boundary": "聚类边界随网格尺度改变，或仅反映某平台的覆盖范围时，不宜把它解释为稳定秩序。英文词仅作检索用。",
+    "related": "001,032",
+    "source": "同名理论的原始出处待核对。相关研究见毛超、岳奥博、沈力、朱一婷《数字孪生技术支撑下城市智慧治理隐秩序显性化的方法体系构建》",
+    "url": "https://g-city.sass.org.cn/_upload/article/files/43/1f/dab341ea44bca18024356265f5c5/b5b5dbe8-ebbd-4df9-8d52-f98e183d61bd.pdf",
+    "group": "L 复杂系统、突发事件与韧性",
+    "need": "当行政服务区与实际就医流向长期错位时，需要识别反复出现的活动范围，才能判断单按常住人口布点会漏掉谁。",
+    "use": "若跨季节验证和居民访谈均支持某个跨区就医圈，可试行相邻站点错时开诊，追踪出行时间及未满足的服务需求。"
+  },
+  {
+    "id": "006",
+    "name": "网格—群体文化理论",
+    "en": "Grid–Group Cultural Theory",
+    "type": "理论",
+    "level": "个体、组织、社会",
+    "tags": "文化偏向、角色约束、群体归属、风险认知、公共卫生、社区防疫",
+    "mechanism": "网格维度描述社会角色和分工对行动的约束，群体维度描述个人融入有边界群体的程度。二者组合形成不同社会关系模式，影响人们如何判断风险、责任和正当的应对方式。",
+    "question": "居民面对相同的传染病风险通报时，为什么有些人支持统一安排，有些人更愿意由邻里协商？",
+    "observe": "先通过社区观察与问卷分别记录角色分工的刚性和成员间的相互义务，再展示内容相同的风险情境，比较不同组合下的责任判断与治理偏好。",
+    "boundary": "不能凭地域或职业给居民固定分类。若偏好差异随既往服务体验消失，应优先检验机构信任的作用。",
+    "related": "068,078",
+    "source": "Douglas，A History of Grid and Group Cultural Theory",
+    "url": "https://semioticon.com/sio/wp-content/uploads/sites/4/2023/09/01-douglas1.pdf",
+    "group": "C 健康传播、信任与互动",
+    "need": "当风险知识相近的居民仍对统一安排意见相左时，考察角色约束和群体义务可以解释他们认可谁来制定规则。",
+    "use": "用同一份风险材料试行社区统一说明与邻里协商两种形式，记录不同参与群体的理解度、发言机会和缺席原因。"
+  },
+  {
+    "id": "007",
+    "name": "政策叙事框架理论",
+    "en": "Narrative Policy Framework (NPF)",
+    "type": "框架",
+    "level": "个体、组织间、政策",
+    "tags": "政策叙事、角色、情节、责任归因、长期护理保险、政策支持、长护险、长期照护",
+    "mechanism": "政策叙事把问题放进具体场景，为受害者、反派和英雄安排角色，借情节将原因与后果联系起来，并引出解决主张。受众的信念可能影响其对同一故事的接受程度。",
+    "question": "把失能照护讲成家庭独自承担的困境或全社会共同分担的风险，会改变公众对长期护理保险筹资的支持吗？",
+    "observe": "由两名编码者独立标注听证材料中的角色、因果情节和政策主张。再固定缴费额与待遇水平，随机呈现不同故事，比较支持度并考察照护经历的影响。",
+    "boundary": "出现高频词不等于形成叙事。若故事同时改变了预期个人收益，就无法把支持度差异单独归于角色安排。",
+    "related": "057,058",
+    "source": "Jones & McBeth，A Narrative Policy Framework: Clear Enough to Be Wrong?",
+    "url": "https://doi.org/10.1111/j.1541-0072.2010.00364.x",
+    "group": "C 健康传播、信任与互动",
+    "need": "当筹资金额和待遇不变，政策支持度却随表述变化时，需分析故事如何分配责任、引出谁应付费的判断。",
+    "use": "在公众咨询前对比两种叙事，核对受访者对缴费与受益范围的理解，修订容易引起受益误判或污名化的措辞。"
+  },
+  {
+    "id": "008",
+    "name": "自动化—增强悖论：人工智能时代的管理理论",
+    "en": "Automation–Augmentation Paradox in Artificial Intelligence and Management",
+    "type": "视角",
+    "level": "团队、组织",
+    "tags": "人工智能、医疗AI、人机协作、自动化、能力增强、病案编码、人工复核、AI",
+    "mechanism": "自动化用机器接管任务，增强则让人借助机器完成判断。两者可在时间和任务之间相互推动，人工纠错为后续自动化提供素材，自动化又可能增加对复杂例外和质量监督的需求。",
+    "question": "病案编码系统逐步接管常见病例后，编码员处理疑难病例的能力与复核负担会怎样变化？",
+    "observe": "按月拆分自动通过、人工修改和升级复核的病例与工时，追踪纠错意见是否进入规则更新。用难度固定的盲测病例比较不同上线批次人员的独立判断能力。",
+    "boundary": "自动通过后，留给人的病例天然更难。若固定难度后的差异消失，平均复核时长增加不能说明人员能力退化。",
+    "related": "012,081",
+    "source": "Raisch & Krakowski，Artificial Intelligence and Management: The Automation–Augmentation Paradox",
+    "url": "https://doi.org/10.5465/amr.2018.0072",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "当软件节约了常规编码工时却增加了疑难复核压力时，单看替代率会遗漏人工学习和系统更新之间的相互影响。",
+    "use": "若盲测发现独立判断能力下降，可试行轮换复核和无辅助练习，持续比较固定难度病例的准确率、工时和返工率。"
+  },
+  {
+    "id": "009",
+    "name": "动态能力理论",
+    "en": "Dynamic Capabilities",
+    "type": "理论",
+    "level": "组织、组织间",
+    "tags": "感知、把握机会、资源重构、基层卫生、居家医疗、服务转型、动态能力",
+    "mechanism": "当需求和技术变化时，组织通过感知新机会、作出投入承诺、重构资源与惯例来调整服务。分析时区分维持既有业务的日常能力与改变业务组合的能力。",
+    "question": "同样面对老龄化需求，哪些社区卫生服务中心能把临时上门服务转化为稳定的居家医疗项目？",
+    "observe": "比较起始人员和预算相近的中心，按时间梳理需求反馈、预算决议、排班重组与项目留存。纳入曾决定投入但最终停止服务的中心，追查转型受阻的环节。",
+    "boundary": "业务增长本身不能充当动态能力的指标。若差异来自专项补贴资格，要单独考察组织是否真正改变惯例。",
+    "related": "052,031",
+    "source": "Teece，Explicating dynamic capabilities: the nature and microfoundations of (sustainable) enterprise performance",
+    "url": "https://doi.org/10.1002/smj.640",
+    "group": "E 组织战略、资源与合作网络",
+    "need": "当资源相近的中心同样看到了新需求，只有部分能持续提供服务时，需要解释它们如何把决策转化为常规排班。",
+    "use": "若项目频繁停在批准后无人排班的环节，可试点固定服务时段与替补制度，监测取消率及原有门诊的等候时间。"
+  },
+  {
+    "id": "010",
+    "name": "自我决定理论",
+    "en": "Self-Determination Theory (SDT)",
+    "type": "理论",
+    "level": "个体、团队",
+    "tags": "自主性、胜任感、关系需要、动机内化、慢病管理、家庭医生、持续参与",
+    "mechanism": "支持自主、胜任和关系需要的环境，有助于个体把外部提出的目标转化为自己认同的目标。需要区分行动的理由和动机的强度，尤其关注外部奖惩撤去后能否继续参与。",
+    "question": "家庭医生与居民共同制定随访目标，能否提高积分奖励结束后居民持续参与慢病随访的意愿与行为？",
+    "observe": "比较提供自主选择和固定目标的团队，记录实际沟通方式。在奖励期内分别测量需要满足与自主性动机，奖励结束后用连续三个月的随访记录检验行为维持。",
+    "boundary": "自选目标可能同时降低任务难度。应比较难度相近的任务，并核实退出是否由搬迁、交通或工时变化引起。",
+    "related": "003,017",
+    "source": "Ryan & Deci，Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+    "group": "A 健康行为、动机与决策",
+    "need": "奖励期间的高参与率既可能源于认同目标，也可能出于追逐积分。要解释奖励撤去后的坚持，需要分辨动机来源。",
+    "use": "在目标难度相近的条件下试行居民自主选定目标，记录自主性动机和奖励结束后三个月的随访留存率。"
+  },
+  {
+    "id": "011",
+    "name": "技术接受与使用统一理论(UTAUT)",
+    "en": "Unified Theory of Acceptance and Use of Technology (UTAUT)",
+    "type": "理论",
+    "level": "个体、组织",
+    "tags": "技术采纳、绩效期望、努力期望、社会影响、便利条件、互联网医院、老年人、数字健康、互联网复诊、本人账户、小程序、提交、家属代办",
+    "mechanism": "在原始模型中，绩效期望、努力期望和社会影响与使用意向相关，便利条件和使用意向关联实际使用。研究者可结合经验、自愿性等因素解释这些联系何时更强。",
+    "question": "老年人愿意使用互联网医院，为什么有些人最终仍未独立完成线上复诊？",
+    "observe": "首次体验后测量预期收益、操作难度、重要他人的态度及使用意向。随后核实设备、认证支持和可用号源，用授权日志与访谈区分本人完成、家属代办与中途退出。",
+    "boundary": "账户登录不能代表本人使用。若已经有意愿的老人主要在无号时退出，应优先检查服务供给限制。",
+    "related": "003,091",
+    "source": "Venkatesh、Morris、Davis & Davis，User Acceptance of Information Technology: Toward a Unified View",
+    "url": "https://doi.org/10.2307/30036540",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "当问卷显示使用意向高而实际完成率低时，需把预期收益、操作难度与现实支持分开，定位意向在哪一步落空。",
+    "use": "若退出主要集中在身份认证环节，可试点现场辅助认证，分别统计本人独立完成、协助完成及转用线下服务的比例。"
+  },
+  {
+    "id": "012",
+    "name": "悖论理论",
+    "en": "Paradox Theory",
+    "type": "理论",
+    "level": "团队、组织",
+    "tags": "相互依存、矛盾、动态平衡、公立医院、标准化、个体化服务",
+    "mechanism": "两个要求既相互牵制又彼此依赖，而且会反复出现。组织只强调其中一端，可能使另一端的问题愈发严重。可以追踪组织如何通过区分任务、重新整合和持续调整应对张力。",
+    "question": "公立医院推行标准化出院流程后，如何在保证交接一致性的同时保留对复杂家庭照护需求的响应？",
+    "observe": "收集多轮流程修订、例外申请和交接复盘记录。沿时间线比较严格统一、允许例外与修订通用规则后，遗漏事项及个别家庭需求得到处理的情况。",
+    "boundary": "先说明两项要求如何互相支撑。若增加一次人手便永久解决冲突，更可能是短期资源短缺。",
+    "related": "008,099",
+    "source": "Smith & Lewis，Toward a Theory of Paradox: A Dynamic Equilibrium Model of Organizing",
+    "url": "https://doi.org/10.5465/amr.2009.0223",
+    "group": "J 制度变迁、职业场域与组织逻辑",
+    "need": "当统一流程和个别调整反复互相牵制、又都关系交接质量时，单次权衡无法解释为何解决一端会重现另一端的问题。",
+    "use": "可试行核心事项统一核对、个别需求单独记录和定期复盘，观察交接遗漏率、未回应需求数及新增记录时间。"
+  },
+  {
+    "id": "013",
+    "name": "事件系统理论",
+    "en": "Event System Theory (EST)",
+    "type": "理论",
+    "level": "团队、组织、组织间",
+    "tags": "事件强度、新颖性、干扰性、关键性、时间、医院信息系统故障、应急流程",
+    "mechanism": "事件的新颖性、干扰性与关键性共同体现事件强度。事件从哪里发生、沿哪些组织关系传播、何时发生及持续多久，会影响其能否打断惯例并触发后续变化。",
+    "question": "医院信息系统中断后，为什么有些科室短暂启用纸质流程，有些却长期保留双轨操作？",
+    "observe": "按故障前演练经历、关键业务受阻范围和业务重要性分别评估事件强度。对齐故障时间、科室接报、临时决策和恢复记录，追踪三个月内各科室流程是否回退。",
+    "boundary": "避免用事后改变的大小倒推事件强度。若长期保留流程由统一命令规定，需考察命令本身的传播过程。",
+    "related": "001,028",
+    "source": "Morgeson、Mitchell & Liu，Event System Theory: An Event-Oriented Approach to the Organizational Sciences",
+    "url": "https://doi.org/10.5465/amr.2012.0099",
+    "group": "L 复杂系统、突发事件与韧性",
+    "need": "同一次故障引发不同科室的长期反应时，需考察事件对当地惯例的冲击和跨科室传播，不能只按停机时长排序。",
+    "use": "根据接报延迟和业务依赖关系确定联合演练顺序，复测备用流程启用时间、恢复后的重复录入量与信息遗漏数。"
+  },
+  {
+    "id": "014",
+    "name": "高阶理论",
+    "en": "Upper Echelons Theory (UET)",
+    "type": "理论",
+    "level": "团队、组织",
+    "tags": "高层梯队理论、高管团队、认知、战略选择、院长、公立医院、资源配置",
+    "mechanism": "这里按管理学的高层梯队理论理解。决策团队的经历和价值观可能影响其关注、解释哪些信息，进而影响组织战略。管理层能否自主决定资源投向，是判断这一机制是否适用的关键。",
+    "question": "医院领导班子成员有基层工作经历时，是否更重视把新增预算用于院外连续照护？",
+    "observe": "将班子履历与历年预算讨论纪要配对，观察基层服务议题由谁提出、怎样进入备选方案和最终预算。比较换届前后变化，并区分自主经费与指定用途经费。",
+    "boundary": "履历只能间接反映认知。若既定转型任务同时决定干部任命和资金用途，二者相关可能来自上级选任。",
+    "related": "094,051",
+    "source": "Hambrick & Mason，Upper Echelons: The Organization as a Reflection of Its Top Managers",
+    "url": "https://doi.org/10.5465/amr.1984.4277628",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "在医院有自主预算权且面对相似需求时，考察管理团队如何凭过往经验解读需求，有助于解释投资优先次序的差异。",
+    "use": "若基层需求很少进入备选项目，可给预算讨论增设基层代表陈述环节，跟踪提案进入评审的比例及被否决的理由。"
+  },
+  {
+    "id": "015",
+    "name": "价值共创理论",
+    "en": "Value Co-Creation / Service-Dominant Logic",
+    "type": "视角",
+    "level": "个体、团队、组织间",
+    "tags": "价值共创、患者参与、资源整合、共同决策、居家康复、照护负担",
+    "mechanism": "在服务主导逻辑下，服务价值取决于使用者如何在具体生活中整合资源。患者、家属与专业人员可以共同调整计划，各方获得的价值和承担的成本可能不同。",
+    "question": "居家康复计划由患者、家属和康复师共同制定时，哪些互动能让计划适合实际生活，又不加重家属负担？",
+    "observe": "配对访谈三方，比较初始计划与实际执行版本，标出由谁提出、采纳或放弃调整。同步跟踪患者自定目标的达成情况、家庭照护时长和主观负担。",
+    "boundary": "到场或签字不足以说明共同创造价值。资源较多的家庭可能既更能参与也更易达成目标，需比较其起点。",
+    "related": "010,047",
+    "source": "McColl-Kennedy 等，Health Care Customer Value Cocreation Practice Styles",
+    "url": "https://doi.org/10.1177/1094670512442806",
+    "group": "B 社会支持、照护与共同体",
+    "need": "当内容相同的服务计划在不同家庭产生不同体验时，需要识别谁调整了方案、动用了什么资源以及成本由谁承担。",
+    "use": "增设患者与家属分别表达目标和时间限制的环节，复盘被采纳的修改，联合评估目标达成与家属新增照护时数。"
+  },
+  {
+    "id": "016",
+    "name": "沟通可见性理论",
+    "en": "Communication Visibility Theory",
+    "type": "理论",
+    "level": "个体、团队、组织",
+    "tags": "消息透明度、关系可见性、元知识、知识共享、远程会诊、医联体",
+    "mechanism": "当第三方可以看见他人的交流内容和交往关系时，便有机会推断谁掌握什么知识、谁与谁有联系。这种关于知识分布的判断可能改变求助路径和重复劳动。",
+    "question": "基层医生旁观医联体平台上获准共享的病例讨论后，能否更准确地找到合适的会诊专家？",
+    "observe": "在去标识化教学平台分组展示讨论内容、协作关系或两者。以后续模拟病例的专家匹配准确率和寻人时长为指标，单列此前从未直接参与讨论的观察者。",
+    "boundary": "活跃发言者也许原本就有更多联系。若仅公开专家名录便取得相同效果，沟通可见性的额外作用有限。",
+    "related": "002,078",
+    "source": "Leonardi，Social Media, Knowledge Sharing, and Innovation: Toward a Theory of Communication Visibility",
+    "url": "https://doi.org/10.1287/isre.2014.0536",
+    "group": "C 健康传播、信任与互动",
+    "need": "如果没有发言的旁观者也能更快找到专家，直接交流频率解释力有限，需要检验他们是否学会了判断谁擅长什么。",
+    "use": "在授权教学空间先试行共享去标识化讨论摘要，以仅提供专家名录为对照，比较新成员选对专家的比例和耗时。"
+  },
+  {
+    "id": "017",
+    "name": "工作需求—资源理论",
+    "en": "Job Demands–Resources Theory (JD-R)",
+    "type": "理论",
+    "level": "个体、团队、组织",
+    "tags": "工作要求、工作资源、职业倦怠、工作投入、护士、夜班、离职意向、JDR、工作要求资源模型",
+    "mechanism": "长期消耗体力或心理努力的工作要求会增加耗竭风险。自主权、支持等工作资源可促进投入，也可能缓冲特定要求造成的损耗。分析时应区分耗竭与投入两条路径。",
+    "question": "护士连续夜班与次日耗竭的关系，是否会因可自主调班而减弱？",
+    "observe": "连接排班表、调班申请记录和班后短问卷，在同一护士的不同工作周内比较连续夜班与耗竭。单独测量工作投入，检验实际可调班程度是否改变前述关联。",
+    "boundary": "有调班规定未必真能调班。人员充足的病区可能同时更易调班、工作量更低，需核对当班护患比及病情构成。",
+    "related": "018,010",
+    "source": "Bakker & Demerouti，Job demands–resources theory: Taking stock and looking forward",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27732008/",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "当相同夜班负荷下的护士耗竭程度不同，需考察调班自主权等资源能否减轻损耗，并区分缓解耗竭与提升投入。",
+    "use": "若自主调班能缓冲连续夜班负担，可试行互换班次和替补安排，追踪申请成功率、次日耗竭及负担是否转移给同事。"
+  },
+  {
+    "id": "018",
+    "name": "资源保存理论",
+    "en": "Conservation of Resources Theory (COR)",
+    "type": "理论",
+    "level": "个体、团队",
+    "tags": "资源丧失、资源投入、损失螺旋、家庭照护者、长期照护、心理压力、护士、职业倦怠",
+    "mechanism": "人们努力保有和积累重视的资源。面临丧失威胁、已经发生损失，或投入后未获得预期回报，都可能引发压力。早期损失还可能削弱应付下一次困难的能力。",
+    "question": "失能老人家庭照护者减少有薪工作后，收入下降是否会进一步压缩购买替代照护的能力并加重时间压力？",
+    "observe": "逐月记录照护时数、缺勤和收入变化、购买照护时长及主观压力。检验早期工时减少、随后替代服务减少和后续压力上升的时序，并比较获得喘息支持的家庭。",
+    "boundary": "一次调查无法识别损失螺旋。老人的功能恶化可能同步推高照护需求与家庭压力，应重复测量并考察其变化。",
+    "related": "017,047",
+    "source": "Hobfoll，Conservation of resources: A new attempt at conceptualizing stress",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2648906/",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "若收入下降又迫使家庭放弃替代服务，使下一期照护压力继续增加，单看当前负担会遗漏资源损失的累积过程。",
+    "use": "若损失集中在首次减工后，可把喘息服务转介提前至该阶段，跟踪后续有薪工时、替代照护使用和家庭压力变化。"
+  },
+  {
+    "id": "019",
+    "name": "信号理论",
+    "en": "Signaling Theory",
+    "type": "理论",
+    "level": "个体、组织、组织间",
+    "tags": "信息不对称、可信信号、质量认证、患者选择、基层首诊、医疗质量",
+    "mechanism": "当接收方难以直接观察服务质量时，会利用可见信号更新判断。若低质量提供者更难取得或维持某项信号，该信号才更可能帮助接收方区分不同提供者。",
+    "question": "在首次选择基层医疗机构时，居民是否更信任可核验的质量认证，哪些条件会削弱这种信任？",
+    "observe": "随机呈现有无认证、核验方式不同的虚构机构简介，固定距离和价格，测量质量预期与首诊选择。再结合认证要求和独立质量记录检查信号能否区分机构。",
+    "boundary": "改变选择只说明居民对标记有反应。若各种质量的机构都能低成本获得认证，选择差异可能来自标记的醒目程度。",
+    "related": "023,053",
+    "source": "Spence，Job Market Signaling",
+    "url": "https://doi.org/10.2307/1882010",
+    "group": "C 健康传播、信任与互动",
+    "need": "在居民无法事前判断质量时，既要解释认证为何改变选择，也要检验低质量机构模仿认证的难度，才能判断其可信度。",
+    "use": "若认证确有区分能力但居民难核实，可在预约页展示核验入口及有效期，比较核验成功率和质量判断准确度。"
+  },
+  {
+    "id": "020",
+    "name": "制度理论",
+    "en": "Organizational Institutional Theory / Institutional Isomorphism",
+    "type": "理论",
+    "level": "组织、组织间、政策",
+    "tags": "新制度主义、组织合法性、制度同形、模仿、医院评审、质量管理",
+    "mechanism": "此处取组织新制度主义的同形解释。组织在争取合法性时，可能因监管约束、面对不确定性时模仿同行，或受专业训练和行业规范影响而采用相似的组织安排。",
+    "question": "不同地区医院为何陆续采用结构相似的质量管理委员会，即使各自优先解决的质量问题并不相同？",
+    "observe": "对照评审通知、标杆医院参访、专业培训与委员会成立时间，追溯章程文字和人员设置的来源。结合会议记录考察相似的形式在日常运作中有何差别。",
+    "boundary": "趋同也可能来自同类业务的共同技术需求。若各院在接触同行或监管要求前已独立试验出相似方案，模仿解释较弱。",
+    "related": "099,065",
+    "source": "DiMaggio & Powell，The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields",
+    "url": "https://doi.org/10.2307/2095101",
+    "group": "J 制度变迁、职业场域与组织逻辑",
+    "need": "当各院面临不同业务问题却采用相似的委员会架构时，需要区分监管要求、同行模仿和专业规范各自的影响。",
+    "use": "若趋同主要出于评审压力，可试点抽查整改事项的实际落实情况，比较问题复发率、整改耗时和材料准备工时。"
+  },
+  {
+    "id": "021",
+    "name": "交易费用理论",
+    "en": "Transaction Cost Economics (TCE)",
+    "type": "理论",
+    "level": "组织、组织间",
+    "tags": "交易成本、资产专用性、不确定性、合同治理、医院外包、医学检验",
+    "mechanism": "交易频率、不确定性和资产专用性会改变寻找伙伴、议价、监督和事后调整的代价。对同一项服务，比较市场采购、长期合作和内部生产各自需要承担的治理成本。",
+    "question": "县医院在什么条件下愿意自建检验中心，或与第三方签订长期合同？",
+    "observe": "按检验项目记录专用设备和接口投入、标本量波动、合同变更及争议处理工时。在质量与时限要求相近的项目间，对比外包协调支出、内部管理费用和生产成本。",
+    "boundary": "外包报价低并不保证总成本低。若外包受资质规定限制，首先应界定医院实际可以选择的组织形式。",
+    "related": "023,076",
+    "source": "Williamson，The Economics of Organization: The Transaction Cost Approach",
+    "url": "https://doi.org/10.1086/227496",
+    "group": "F 卫生经济、激励与制度设计",
+    "need": "当外包报价更低却频繁出现合同调整与协调困难时，纳入专用投入和事后治理成本才能比较自建与外包的代价。",
+    "use": "制作分项目全成本表，模拟业务量变化和更换供应商的费用，比较不同合同期限下的总成本与超时交付率。"
+  },
+  {
+    "id": "022",
+    "name": "公共选择理论",
+    "en": "Public Choice Theory / Constitutional Political Economy",
+    "type": "理论",
+    "level": "组织间、政策、社会",
+    "tags": "集体决策、表决规则、外部成本、协商成本、卫生预算、偏远地区",
+    "mechanism": "从参与者各自的偏好和约束出发，考察集体决策规则如何汇总利益。更高的同意门槛可能减少决定给反对者带来的损失，也可能增加达成协议所需的时间与协调成本。",
+    "question": "区域卫生预算表决提高通过门槛后，偏远乡镇服务点被撤并的风险和预算决策时长会怎样变化？",
+    "observe": "让参与者按不同乡镇条件模拟分配同一笔预算，随机变更表决门槛。记录达成协议的轮次、未通过的方案和各地居民出行时间变化，并观察是否出现交换支持。",
+    "boundary": "表决记录无法呈现所有会前协商。若选项早被财政部门限定，应把议程控制与正式投票的影响分开。",
+    "related": "024,026",
+    "source": "Buchanan & Tullock，The Calculus of Consent: Logical Foundations of Constitutional Democracy",
+    "url": "https://about.libertyfund.org/books/the-calculus-of-consent-2/",
+    "group": "F 卫生经济、激励与制度设计",
+    "need": "当预算方案的总收益相近但损失集中在少数乡镇时，需要分析表决门槛如何同时改变少数方处境和协商成本。",
+    "use": "用历次预算提案模拟不同通过规则，比较最偏远乡镇的新增出行时间、预算悬而未决的比例及所需审议轮次。"
+  },
+  {
+    "id": "023",
+    "name": "委托—代理理论",
+    "en": "Principal–Agent Theory / Agency Theory",
+    "type": "理论",
+    "level": "个体、组织、组织间、政策",
+    "tags": "委托代理、目标冲突、信息不对称、道德风险、医保支付、绩效考核、家庭医生签约、DRG、DIP、家庭医生、履约率",
+    "mechanism": "委托方把任务交给代理方，但双方目标可能不一致，委托方也难以核实所有行动。合同规定的奖励、监督方式与风险分担会影响代理方把努力投向哪些工作。",
+    "question": "家庭医生团队按签约数量获得奖励时，会否把原本用于持续随访的时间转去发展新签约居民？",
+    "observe": "对照不同考核权重下团队的签约数、工作日程和老签约居民随访完成率。用抽样回访核实实际服务，追踪考核变化前后工时分配并校正服务对象的需求差异。",
+    "boundary": "签约增加而随访下降也可能源于人手紧缺。应检查人员变动、居民迁移和随访记录口径，避免直接归因于违规。",
+    "related": "021,025",
+    "source": "Eisenhardt，Agency Theory: An Assessment and Review",
+    "url": "https://doi.org/10.5465/amr.1989.4279003",
+    "group": "F 卫生经济、激励与制度设计",
+    "need": "同一团队在奖励改变后将工时转向易计量的签约任务，需结合目标差异和监督难度，解释其他服务为何被挤压。",
+    "use": "若回访证实老居民服务被挤压，可试点在考核中加入连续随访指标和随机核验，兼顾新签约数量与既有服务质量。"
+  },
+  {
+    "id": "024",
+    "name": "制度分析与发展框架",
+    "en": "Institutional Analysis and Development Framework (IAD)",
+    "type": "框架",
+    "level": "组织间、政策、社会",
+    "tags": "行动情境、实际运作规则、集体行动、共同资源、医共体、共享设备、资源公平",
+    "mechanism": "物质条件、共同体特征和实际运作的规则共同塑造行动情境。梳理谁能参与、掌握何种信息、有哪些可选行动及其后果，再考察互动结果怎样反馈到下一轮规则调整。",
+    "question": "同一县域医共体共享影像设备时，为什么部分乡镇卫生院总是排不到合适的检查时段？",
+    "observe": "复原一次预约从申请到确认的完整过程。对照书面优先级与平台权限、临时插单和申诉记录，按机构比较申请成功率及调整规则前后的等候时间分布。",
+    "boundary": "框架帮助定位差异来源，具体预测还须说明哪条规则改变了谁的选择。要排除交通时段与病例紧急程度的影响。",
+    "related": "029,025",
+    "source": "Ostrom，Background on the Institutional Analysis and Development Framework",
+    "url": "https://doi.org/10.1111/j.1541-0072.2010.00394.x",
+    "group": "F 卫生经济、激励与制度设计",
+    "need": "共享规则写得相同却出现持续的机构间差距时，需还原谁有权限插单、谁能申诉，才能解释实际分配如何形成。",
+    "use": "若未记录的插单导致部分机构长期等候，可试行注明优先理由和复核程序，按机构与紧急程度监测等待差距。"
+  },
+  {
+    "id": "025",
+    "name": "机制设计理论",
+    "en": "Mechanism Design Theory",
+    "type": "理论",
+    "level": "组织间、政策",
+    "tags": "激励相容、参与约束、私人信息、预算约束、公共卫生采购、移动体检",
+    "mechanism": "从希望实现的配置目标出发，设计参与者报告信息、获得任务和收取支付的规则。先明确各方私有信息和可选行动，再推导在何种假设下诚实报告、参与和履约符合各自利益。",
+    "question": "在服务质量可核验的前提下，怎样采购偏远村移动体检服务，才能兼顾真实成本申报、机构参与和预算上限？",
+    "observe": "设定机构的私有成本与退出收益，推导不同报价下的中标和支付结果。检查如实报价是否最优、接受合同是否合算，再用模拟成本比较超支概率与未覆盖村数。",
+    "boundary": "诚实报价的结论取决于信息和竞争假设。若机构可以串标或降低难以核验的质量，需要重新分析可行规则。",
+    "related": "023,026",
+    "source": "瑞典皇家科学院评奖委员会，Mechanism Design Theory（2007 年科学背景材料）",
+    "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2007.pdf",
+    "group": "F 卫生经济、激励与制度设计",
+    "need": "当机构比采购方更清楚自身成本时，仅按理想成本安排服务会忽略策略报价，需要判断什么规则能让真实申报合算。",
+    "use": "在招标前模拟不同分包方式和支付规则，检验偏离真实报价能否获利，并将无人投标率、偏远村覆盖率与超支风险并列比较。"
+  },
+  {
+    "id": "026",
+    "name": "博弈论",
+    "en": "Game theory, Nash equilibrium",
+    "type": "理论",
+    "level": "个体、组织间、政策",
+    "tags": "纳什均衡、策略互动、医保稽核、医院编码、支付改革、DRG、DIP",
+    "mechanism": "一方策略的收益取决于其他参与者如何选择。以非合作博弈为例，给定他人策略后，若任何一方都无法通过单独改变策略提高自身收益，该策略组合就构成纳什均衡。",
+    "question": "按病组付费后，医保部门的稽核概率和医院的编码选择会如何相互影响？",
+    "observe": "列出可选策略、信息、行动顺序及收益来源。用随机抽查子样本估计编码偏差，分辨稽核部门对既往偏差的反应和医院对预期稽核的反应。",
+    "boundary": "若编码偏差集中在新手培训期且不随稽核变化，先考虑学习成本。只看重点稽核病例还会高估偏差。",
+    "related": "025,023",
+    "source": "John F. Nash Jr., Equilibrium Points in N-Person Games",
+    "url": "https://doi.org/10.1073/pnas.36.1.48",
+    "group": "F 卫生经济、激励与制度设计",
+    "need": "当稽核人员也会根据医院表现调整抽查对象时，固定稽核强度的分析会漏掉双方相互预判引起的策略变化。",
+    "use": "建立稽核与编码的收益矩阵，比较不同抽查安排下的预期偏差，再用独立随机复核样本检验预测。"
+  },
+  {
+    "id": "027",
+    "name": "整体性治理",
+    "en": "Holistic governance, joined-up government",
+    "type": "框架",
+    "level": "组织间、政策",
+    "tags": "跨部门、碎片化、医养结合、整合照护、联合预算、服务衔接",
+    "mechanism": "围绕居民的完整需求，追踪部门分割怎样造成服务断点。共同目标、资金安排、信息共享与责任衔接可改变各部门仅完成本环节任务的激励。",
+    "question": "出院老人申请居家护理时，医院和民政部门共用评估结果，能否减少重复核验和等待？",
+    "observe": "沿患者实际办理路径画出流程，核对谁能采信谁的评估。对比改革前后每人重复提交材料次数、出院至首次服务天数，以及未能完成申请的比例。",
+    "boundary": "统一窗口可能只改变表面流程。若后台仍重复审核，应检查等待缩短是否源于临时增派人手。",
+    "related": "029,075",
+    "source": "Perri 6, Diana Leat, Kimberly Seltzer & Gerry Stoker, Towards Holistic Governance: The New Reform Agenda",
+    "url": "https://www.bloomsbury.com/uk/towards-holistic-governance-9780333928929/",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "若各部门都按时办结而老人仍反复提交材料，需要沿完整服务过程辨认责任和信息在哪一环断开。",
+    "use": "选取重复核验最多的环节试行评估互认，指定退件处理人，用首次服务等待时间和错退件数评估成效。"
+  },
+  {
+    "id": "028",
+    "name": "韧性治理",
+    "en": "Resilience governance, health system resilience",
+    "type": "框架",
+    "level": "组织、组织间、政策",
+    "tags": "卫生系统韧性、应急管理、洪灾、服务连续性、透析、跨区调度",
+    "mechanism": "在卫生系统韧性框架下，治理者整合信息、应对不确定性、协调跨层级依赖并争取公众认可。可据此考察系统遭受冲击时如何吸收压力、调整安排或重组服务。",
+    "question": "洪灾导致部分透析点停运时，区域互助协议能否缩小偏远患者与城区患者之间的服务中断差距？",
+    "observe": "按灾前常规频次估算应服务人次，逐日比较各地区缺口及恢复时间。核对调度日志、接收机构余量与交通恢复记录，追踪哪些互助条款实际启动。",
+    "boundary": "冲击强度和受损程度需可比。区域总量恢复也可能掩盖偏远患者持续中断或接收点挤占原有服务。",
+    "related": "031,013",
+    "source": "Karl Blanchet et al., Governance and Capacity to Manage Resilience of Health Systems: Towards a New Conceptual Framework",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28812842/",
+    "group": "L 复杂系统、突发事件与韧性",
+    "need": "当机构平时的服务量相近，灾后中断程度却不同，常态绩效难以反映跨区调度和维持基本服务的能力。",
+    "use": "以不同道路中断情景开展桌面推演，检验互助协议能否覆盖偏远地区，分别记录转运等待和接收点新增负荷。"
+  },
+  {
+    "id": "029",
+    "name": "协同治理",
+    "en": "Collaborative governance",
+    "type": "框架",
+    "level": "组织间、政策",
+    "tags": "多方协商、共同决策、医联体、社区康复、信任、社会组织、医共体",
+    "mechanism": "在安塞尔与加什的框架中，公共机构与非政府参与者共同协商。既往冲突、资源差距、议事规则与主持方式影响对话质量，小规模合作成果又可能增强信任与承诺。",
+    "question": "街道、社区卫生服务中心与残障人士组织共同制定康复转介规则时，哪些早期成果能促成后续承诺？",
+    "observe": "逐轮核对会议记录、方案修订和履约情况，追踪谁提出试办、谁调整立场、哪些承诺兑现。访谈中途退出者，并比较先前合作经历不同的街道。",
+    "boundary": "到会不代表有决策权。若方案在协商前已经敲定，落实主要依靠上级考核，应优先考察行政动员。",
+    "related": "027,034",
+    "source": "Chris Ansell & Alison Gash, Collaborative Governance in Theory and Practice",
+    "url": "https://doi.org/10.1093/jopart/mum032",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "若参与者无法靠上下级命令协调，且过去的失信影响今天的合作，就要解释共同决策如何逐步获得各方承认。",
+    "use": "先试办一条各方都能核实的转介流程，公开承诺兑现情况，再观察弱势参与方的提议是否进入下一轮方案。"
+  },
+  {
+    "id": "030",
+    "name": "敏捷治理",
+    "en": "Agile governance, agile government",
+    "type": "实践方法",
+    "level": "团队、组织、政策",
+    "tags": "迭代、用户反馈、跨职能团队、预约挂号、适老化、服务设计",
+    "mechanism": "将公共服务改进拆成可试用的小步骤，由一线人员、技术人员和服务对象反复检验。团队根据实际使用反馈调整优先顺序，减少在最终交付时才发现需求错位的风险。",
+    "question": "老年人预约挂号流程中，允许一线导诊员和老年用户参与每轮测试，能否减少反复退回上一步的情况？",
+    "observe": "将用户测试记录与版本变更逐项对应，观察反馈到修正的时间、失败步骤及独立完成率。另访谈中途放弃者，记录工作人员代办的频次。",
+    "boundary": "快速上线本身不足以证明存在迭代学习。若完成率提升来自现场代办，不能据此判断软件更易用。",
+    "related": "031,033",
+    "source": "Ines Mergel, Sukumar Ganapati & Andrew B. Whitford, Agile: A New Way of Governing",
+    "url": "https://doi.org/10.1111/puar.13202",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "项目按期交付仍可能让老年人用不起来。若困难藏在操作细节中，需要追踪使用者的反馈怎样影响下一版设计。",
+    "use": "从重复退回最多的页面开始小范围测试，记录每次修改后老年用户独立完成的比例，保留线下服务渠道。"
+  },
+  {
+    "id": "031",
+    "name": "适应性治理",
+    "en": "Adaptive governance",
+    "type": "框架",
+    "level": "组织间、政策",
+    "tags": "社会学习、跨层级网络、气候健康、热浪预警、社区、动态调整",
+    "mechanism": "这一框架源于社会生态系统研究。多层级行动者通过监测、知识交流和共同学习调整治理规则，桥接不同群体的组织可以帮助地方经验进入正式决策。",
+    "question": "连续多个夏季后，社区对独居老人受热风险的观察，如何改变气象与卫生部门的联合响应规则？",
+    "observe": "按年度对照风险地图、走访反馈、联席会议纪要与预案版本，追踪一项地方观察从提出到改变触发条件的过程，并选取未被采纳的建议对照。",
+    "boundary": "按既定阈值启动预案只说明规则得到执行。若修订完全来自统一指令，地方学习的解释力有限。",
+    "related": "028,035",
+    "source": "Carl Folke, Thomas Hahn, Per Olsson & Jon Norberg, Adaptive Governance of Social-Ecological Systems",
+    "url": "https://doi.org/10.1146/annurev.energy.30.050504.144511",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "若风险分布随气候和人口变化，执行旧预案的速度无法回答地方知识怎样转化为下一季更合适的响应规则。",
+    "use": "为社区观察建立年度审议记录，注明采纳或搁置理由，下一季复查曾被遗漏的独居老人能否收到服务。"
+  },
+  {
+    "id": "032",
+    "name": "数字公共治理/智能公共治理",
+    "en": "Digital public governance, smart governance",
+    "type": "研究领域",
+    "level": "组织间、政策",
+    "tags": "数字政府、智能审核、医保报销、数据共享、数字鸿沟、申诉",
+    "mechanism": "区分公共服务数字化与借助数据分析辅助决策两类过程。参照智能治理研究，将技术和组织安排、实施策略、预期公共结果分别界定，考察决策权与纠错责任如何分配。",
+    "question": "医保异地报销从网上提交转向自动核验后，哪些申请人还需要线下往返，原因是什么？",
+    "observe": "分开记录提交渠道、自动退回原因和人工复核权限。对比不同年龄及地区申请人的往返次数、撤销退回率与总办理时间，补访没有提交成功的人。",
+    "boundary": "平台使用率反映不了未进入系统的人群。若报销目录同期调整，需区分待遇规则变化与技术影响。",
+    "related": "081,060",
+    "source": "Manuel Pedro Rodríguez Bolívar & Albert J. Meijer, Smart Governance: Using a Literature Review and Empirical Analysis to Build a Research Model",
+    "url": "https://doi.org/10.1177/0894439315611088",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "若线上办理更快却带来更多重复申诉，就要拆开数字提交、自动判定和人工纠错，定位新增负担产生在哪里。",
+    "use": "按退回原因绘制申诉流程，给高频误退事项试设人工复查入口，分群比较纠错时长和再次跑窗口的比例。"
+  },
+  {
+    "id": "033",
+    "name": "实验主义治理",
+    "en": "Experimentalist governance",
+    "type": "框架",
+    "level": "组织间、政策",
+    "tags": "政策试点、地方裁量、同侪评议、指标修订、家庭医生、签约服务",
+    "mechanism": "参与者暂定共同目标和评估尺度，地方自行选择实施路径，定期报告并接受同侪比较。各方利用差异与失败经验反过来修订共同目标、指标及执行程序。",
+    "question": "家庭医生签约服务试点中，县际互评如何推动上级把考核重点从签约数量转向服务连续性？",
+    "observe": "比对各县实施办法、互评意见、上级指标草案与定稿，追踪引起争议的指标由谁提出、何时修改及依据何在，同时寻找未改变上级规则的试点。",
+    "boundary": "单次试点后统一推广缺少反复修订环节。若新指标早已由上级决定，应降低对同侪学习的解释权重。",
+    "related": "030,031",
+    "source": "Charles F. Sabel & Jonathan Zeitlin, Experimentalist Governance",
+    "url": "https://doi.org/10.1093/oxfordhb/9780199560530.013.0012",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "地方试点做法不同并不必然带来政策学习。要解释基层经验何以改变共同考核尺度，就要追踪互评和修订。",
+    "use": "设计跨县互评表，要求同时说明做法差异和指标局限，追踪互评意见进入下一版考核办法的具体条款。"
+  },
+  {
+    "id": "034",
+    "name": "元治理",
+    "en": "Metagovernance, governance of networks",
+    "type": "视角",
+    "level": "组织间、政策",
+    "tags": "治理网络、议事规则、代表性、医共体、权力配置、问责",
+    "mechanism": "关注谁在塑造治理网络的运作条件。主导者可通过设置成员资格、授权与资源边界间接引导网络，也可亲自协调冲突或参与协商，效率与代表性可能相互牵制。",
+    "question": "县卫生主管部门改变医共体议事规则后，乡镇卫生院是否更有机会影响设备采购顺序？",
+    "observe": "核对章程中的提案权、表决权、否决权及预算权限。逐项跟踪基层提案进入议程、获得讨论和得到执行的比例，并记录主管部门何时直接介入。",
+    "boundary": "若采购清单已由行政命令逐项指定，网络几乎没有自主空间。此时应检验层级控制能解释多少结果。",
+    "related": "029,024",
+    "source": "Eva Sørensen & Jacob Torfing, Making Governance Networks Effective and Democratic through Metagovernance",
+    "url": "https://doi.org/10.1111/j.1467-9299.2009.01753.x",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "当医共体各方都有合作意愿，基层意见却总进不了议程，需要追问谁设定了参与资格、议程和资源边界。",
+    "use": "先绘制不同成员的正式与实际权限表，再试行基层轮值提案，追踪提案进入议程和获得预算的比例。"
+  },
+  {
+    "id": "035",
+    "name": "反身性治理",
+    "en": "Reflexive governance",
+    "type": "视角",
+    "level": "组织、政策、社会",
+    "tags": "反思、政策反馈、意外后果、绩效考核、医疗质量、患者参与",
+    "mechanism": "治理活动本身也会塑造所要解决的问题。参与者识别政策带来的间接后果和知识局限，重新审视原来的问题定义、价值选择、决策程序与目标。",
+    "question": "平均住院日考核引发出院后照护负担争议时，患者与家属的声音能否改变管理者对效率的定义？",
+    "observe": "比较质询前后的会议争论、绩效文件和预算分配，查找家属时间成本与院外服务缺口是否进入正式评估，并核对谁取得后续评审席位。",
+    "boundary": "若管理者只是放宽考核天数，评价目标、证据来源与决策权均未改变，常规参数调整就足以解释。",
+    "related": "031,047",
+    "source": "Jan-Peter Voß, Dierk Bauknecht & René Kemp (eds.), Reflexive Governance for Sustainable Development",
+    "url": "https://www.e-elgar.com/shop/usd/reflexive-governance-for-sustainable-development-9781845425821.html",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "当缩短住院日把成本转移给家庭，单看目标达成率会遗漏指标本身带来的问题，需要重新审视效率的定义。",
+    "use": "邀请照护者参与指标复审，将出院后家庭投入时间和服务缺口与住院日并列报告，观察预算选择是否改变。"
+  },
+  {
+    "id": "036",
+    "name": "场域理论",
+    "en": "Field theory, Bourdieu, habitus and capital",
+    "type": "理论",
+    "level": "个体、组织、社会",
+    "tags": "布迪厄、惯习、资本、象征权力、医院职称、全科医学",
+    "mechanism": "按布迪厄的关系视角，场域中的位置取决于特定资本的分布与认可规则。行动者在长期经历中形成的惯习与其所处位置共同影响实践，也可能再生产既有等级。",
+    "question": "医院职称评审中，为什么全科医生积累的社区信任较难转换为与专科论文相当的专业声望？",
+    "observe": "重建评审标准和委员职业轨迹，比较论文、同行推荐与社区评价在评议中的实际分量。访谈候选人如何预判何种业绩值得投入，追踪规则调整后的选择。",
+    "boundary": "需证明不同资本受到差别认可。若同一岗位内的差异完全来自硬性年限门槛，先检验资格限制。",
+    "related": "037,078",
+    "source": "Pierre Bourdieu & Loïc J. D. Wacquant, An Invitation to Reflexive Sociology",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/I/bo3649674.html",
+    "group": "J 制度变迁、职业场域与组织逻辑",
+    "need": "若相似工作投入在不同专业换来的认可差距很大，单看个人产出难以解释哪些成绩可被转换成职业地位。",
+    "use": "用匿名配对履历比较评委对社区贡献与科研产出的权重，找出有争议的评价项目，再试评修订后的标准。"
+  },
+  {
+    "id": "037",
+    "name": "策略行动场域理论",
+    "en": "Strategic action fields (SAF)",
+    "type": "理论",
+    "level": "组织、组织间、政策",
+    "tags": "战略行动场域、在位者、挑战者、社会技能、互联网医院、规则竞争",
+    "mechanism": "参与者围绕共同认可的利害关系形成局部秩序。在位者维护既有安排，挑战者可能借助外部冲击和结盟机会，运用争取他人合作的社会技能重塑规则。",
+    "question": "互联网复诊纳入支付范围后，基层机构如何与平台结盟，争取原由大医院掌握的转诊规则制定权？",
+    "observe": "根据改革前的权限和资源识别位置，追踪支付政策、各方公开主张、合作协议和治理席位的变化。比较成功与失利的联盟如何争取关键支持者。",
+    "boundary": "组织类型不能直接决定谁是挑战者。若各方未相互关注且没有共同争夺的规则，需重新界定场域边界。",
+    "related": "036,065",
+    "source": "Neil Fligstein & Doug McAdam, A Theory of Fields",
+    "url": "https://academic.oup.com/book/6067",
+    "group": "J 制度变迁、职业场域与组织逻辑",
+    "need": "当新支付政策给多方同样的准入机会，却只有部分机构取得规则制定权时，需要解释联盟如何动摇既有秩序。",
+    "use": "画出政策前后各方结盟和议事席位的变化，找出支持基层提案的关键参与者，评估共同提案的可行性。"
+  },
+  {
+    "id": "038",
+    "name": "福柯的权力—知识理论",
+    "en": "Foucault, power/knowledge, normalization",
+    "type": "视角",
+    "level": "个体、组织、社会",
+    "tags": "权力知识、规训、规范化、健康档案、慢病管理、风险分类",
+    "mechanism": "分类、检查和记录使某些差异成为可见、可比较的知识。制度又借助这些知识划定正常与异常、分派责任，并影响个人如何理解自己和管理行为。",
+    "question": "基层慢病随访表中的“不配合”标签怎样形成，又如何影响工作人员和居民对失访责任的理解？",
+    "observe": "对读不同时期的表格、培训话语与脱敏随访记录，观察填表时哪些理由能被写入。分别访谈工作人员和居民，追踪标签被沿用、质疑或改写的过程。",
+    "boundary": "避免从一个分类直接推断规训效果。若标签仅为系统默认值且没人据此采取行动，应考察录入惯例。",
+    "related": "073,083",
+    "source": "Michel Foucault, Power/Knowledge: Selected Interviews and Other Writings, 1972–1977",
+    "url": "https://www.penguinrandomhouse.com/books/55032/powerknowledge-by-michel-foucault/",
+    "group": "K 社会结构、空间与权力关系",
+    "need": "若居民拒访、联系不上和工作冲突都被记为不配合，仅统计失访率看不到填表规则如何塑造责任归属。",
+    "use": "将原始叙述与最终分类逐项对照，试设居民补充原因的渠道，抽查标签修正率和后续联系安排的变化。"
+  },
+  {
+    "id": "039",
+    "name": "液态社会理论",
+    "en": "Liquid modernity, individualization",
+    "type": "视角",
+    "level": "个体、社会",
+    "tags": "鲍曼、液态现代性、流动人口、灵活就业、慢病随访、风险个体化",
+    "mechanism": "鲍曼以液态现代性刻画长期承诺和制度安排趋于不稳定的社会处境。用于卫生研究时，可追问就业、居住与服务关系的频繁重组如何把协调风险转移给个人。",
+    "question": "平台劳动者更换住处和工作站点后，谁来负责衔接慢病随访，这项责任怎样在机构与个人之间转移？",
+    "observe": "按月重建就业、居住、签约和随访时间线，记录每次变动后由谁找医生、补材料、重建联系。对照频繁搬迁但服务关系保持稳定的劳动者。",
+    "boundary": "流动次数不足以代表制度承诺松动。若缺访仅在工作高峰出现且责任归属稳定，工时约束更为直接。",
+    "related": "041,047",
+    "source": "Zygmunt Bauman, Liquid Modernity",
+    "url": "https://www.wiley.com/en-us/shop/general-sociology/liquid-modernity-p-9780745624105",
+    "group": "K 社会结构、空间与权力关系",
+    "need": "当劳动者每次换岗都要自己重建服务关系，人口流动指标无法解释连续照护的协调成本为何落在个人身上。",
+    "use": "绘制跨站点服务交接清单，试设原机构协助转接的流程，比较劳动者自行联系次数和随访间隔。"
+  },
+  {
+    "id": "040",
+    "name": "社会系统理论",
+    "en": "Social systems theory, Luhmann, autopoiesis",
+    "type": "理论",
+    "level": "组织、组织间、社会",
+    "tags": "卢曼、沟通、自我生产、系统边界、医保审核、医疗争议",
+    "mechanism": "这里采用卢曼的沟通取向。社会系统通过前后相接的沟通持续再生产自身。不同系统依照各自的区分处理外部信息，同一事件可能引出难以直接衔接的判断。",
+    "question": "同一份治疗说明为何足以让临床团队继续讨论，却无法让医保复核人员重启费用审核？",
+    "observe": "在脱敏病例中串联病程摘要、结算通知、申诉书及回复，标记各环节接受哪些理由并引发何种后续沟通。比较成功重启复核与未重启的案例。",
+    "boundary": "勿将每个科室直接等同于独立的功能系统。如果补传缺失附件就能消除分歧，技术性阻断可能更关键。",
+    "related": "099,038",
+    "source": "Niklas Luhmann, Soziale Systeme: Grundriß einer allgemeinen Theorie",
+    "url": "https://www.suhrkamp.de/buch/niklas-luhmann-soziale-systeme-t-9783518282663",
+    "group": "K 社会结构、空间与权力关系",
+    "need": "若同一份材料在临床和医保环节引出完全不同的后续行动，仅增加信息量难以解释双方为何持续各说各话。",
+    "use": "编制临床理由与审核所需信息的对应表，选取高频争议试用，检查首次补充说明后进入实质复核的比例。"
+  },
+  {
+    "id": "041",
+    "name": "埃利亚斯的构型社会理论",
+    "en": "Figurational sociology, process sociology, Norbert Elias",
+    "type": "理论",
+    "level": "个体、组织间、社会",
+    "tags": "形构社会学、相互依赖、权力平衡、家庭照护、长期照护、护工、长护险",
+    "mechanism": "人在相互依赖中构成持续变化的关系网络。权力随各方对彼此需要的程度而变动，许多行动交织会形成无人预先设计的长期结果，需要在过程中解释位置变化。",
+    "question": "居家照护服务逐渐普及时，老人、成年子女和护工之间安排日常作息的权力如何变化？",
+    "observe": "分阶段访谈同一家庭及照护人员，记录谁能替换服务提供者、谁掌握付款与时间安排。重建意见冲突和妥协过程，比较替代照护资源不同的家庭。",
+    "boundary": "单次问卷难以说明依赖关系的演变。若安排随老人功能状态变化即刻调整，需检验照护需要的直接影响。",
+    "related": "047,036",
+    "source": "Norbert Elias, What Is Sociology?",
+    "url": "https://cup.columbia.edu/book/what-is-sociology/9780231045513/",
+    "group": "K 社会结构、空间与权力关系",
+    "need": "当家庭成员的正式身份保持不变，日常决定权却随照护替代资源而移动，需要追踪彼此依赖的长期变化。",
+    "use": "建立同一家庭的分期关系图，将服务替换、费用承担和决定权标在一起，定位老人意愿经常被忽略的环节。"
+  },
+  {
+    "id": "042",
+    "name": "空间生产理论",
+    "en": "The production of space, spatial practice",
+    "type": "理论",
+    "level": "个体、组织、社会",
+    "tags": "列斐伏尔、空间实践、空间表象、表征性空间、就医可及性、无障碍",
+    "mechanism": "规划者构想的空间、日常活动实际形成的空间和使用者体验并赋予意义的空间彼此影响。卫生设施的可达性会在规划、管理与使用的互动中持续改变。",
+    "question": "医院地图上标为无障碍的路线，为何在轮椅使用者的实际就医过程中常被绕开？",
+    "observe": "把设计图、门禁与保洁排班叠加到陪同行走记录上，测量不同时间的绕行距离及等待时间。请参与者在图上标出感到不便或不愿停留的位置并解释。",
+    "boundary": "单看直线距离难以说明空间如何形成。若仅因一部电梯短期检修而绕行，应先核查常态使用情况。",
+    "related": "091,087",
+    "source": "Henri Lefebvre, The Production of Space",
+    "url": "https://www.wiley.com/en-us/the-production-of-space-p-9780631181774",
+    "group": "K 社会结构、空间与权力关系",
+    "need": "地图上可达的设施在实际使用中仍被绕开时，需要同时解释设计意图、日常管理和使用者体验之间的落差。",
+    "use": "让轮椅使用者分时段核查路线，优先调整反复出现的门禁或堆物障碍，再测绕行距离与独立通行率。"
+  },
+  {
+    "id": "043",
+    "name": "独异性理论",
+    "en": "Society of singularities, singularization",
+    "type": "视角",
+    "level": "组织、社会",
+    "tags": "莱克维茨、独特性、文化评价、名医、线上问诊、注意力分配",
+    "mechanism": "莱克维茨关注人、物与体验如何在展示、比较和评价中被赋予独一无二的价值。可据此研究平台如何凸显某类服务的独特性，以及常规服务如何被忽略。",
+    "question": "线上问诊平台突出医生的个人故事后，患者是否更倾向于将某些常规咨询也留给特定名医？",
+    "observe": "向参与者随机展示资历、费用及号源相同但叙事方式不同的模拟主页，比较愿意等待的时间。追问选择理由，区分对独特风格的认可和对疗效的推断。",
+    "boundary": "高点击量也可能来自首页位置或质量信号。若平衡曝光和资历后差异消失，独异性解释便受到削弱。",
+    "related": "019,053",
+    "source": "Andreas Reckwitz, Die Gesellschaft der Singularitäten: Zum Strukturwandel der Moderne",
+    "url": "https://www.suhrkamp.de/buch/andreas-reckwitz-die-gesellschaft-der-singularitaeten-t-9783518587423",
+    "group": "K 社会结构、空间与权力关系",
+    "need": "在资历和临床信息相近时，患者仍愿为特定医生额外等待，就值得考察展示与评价怎样塑造不可替代感。",
+    "use": "用模拟页面比较个人故事与服务能力说明两种展示方式，观察常规咨询的选择集中度和预期等待时间。"
+  },
+  {
+    "id": "044",
+    "name": "罗萨的共鸣理论",
+    "en": "Resonance, sociology of our relationship to the world",
+    "type": "理论",
+    "level": "个体、团队、社会",
+    "tags": "哈特穆特·罗萨、异化、回应、关系转变、全科门诊、医患沟通",
+    "mechanism": "共鸣关心人如何被他者或世界触动、用自己的声音回应并在关系中发生变化。各方可以保留差异，共鸣能否发生和将朝何处发展都无法完全预先控制。",
+    "question": "连续就诊中，患者讲述生活困难的哪一刻触动了家庭医生，又怎样改变双方对随访目标的理解？",
+    "observe": "经同意记录连续会谈，分别请双方回忆改变想法的具体片段，对照下次会谈中目标与行动的变化。纳入双方仍有分歧但愿意继续回应的案例。",
+    "boundary": "满意度高、谈话愉快或遵从安排都不足以识别共鸣。若一方只是礼貌附和，应谨慎解释关系变化。",
+    "related": "045,010",
+    "source": "Hartmut Rosa, Resonanz: Eine Soziologie der Weltbeziehung",
+    "url": "https://www.suhrkamp.de/buch/hartmut-rosa-resonanz-t-9783518298725",
+    "group": "B 社会支持、照护与共同体",
+    "need": "患者即使给出相同的满意度评分，也可能分别经历礼貌附和与真正被触动，需要辨认回应如何改变彼此理解。",
+    "use": "用双方各自标注的对话片段开展沟通复盘，追踪下次会谈是否回应上次的生活顾虑，避免给共鸣硬性打分。"
+  },
+  {
+    "id": "045",
+    "name": "互动仪式链理论",
+    "en": "Interaction ritual chains (IRC)",
+    "type": "理论",
+    "level": "个体、团队",
+    "tags": "柯林斯、共同关注、情感能量、成员边界、患者互助、病友群体",
+    "mechanism": "共同在场、参与边界、注意焦点和共享情绪相互强化，成功互动可生成群体团结、象征与情感能量。参与者把这些体验带入下一次互动，由此形成链条。",
+    "question": "线下病友互助会中，哪些共同经历会让新成员在下一次活动中主动帮助他人？",
+    "observe": "连续观察多场活动，记录新成员何时加入对话、哪些共同说法被反复引用。会后访谈参与感和行动信心，再追踪出席及主动帮忙的变化。",
+    "boundary": "持续参与也可能源于原有友谊或交通补贴。若只有原本活跃者留下，需追访退出者并考虑自我选择。",
+    "related": "044,078",
+    "source": "Randall Collins, Interaction Ritual Chains",
+    "url": "https://doi.org/10.1515/9781400851744",
+    "group": "B 社会支持、照护与共同体",
+    "need": "同样的互助内容有时能激发后续帮助，有时散会就结束，需要说明哪些现场互动能把参与动力延续到下一次。",
+    "use": "试用轮流讲述和共同回顾的活动形式，连续记录新成员主动发言、再次出席及第一次帮助他人的时点。"
+  },
+  {
+    "id": "046",
+    "name": "威廉·弗卢塞尔的姿态理论",
+    "en": "Vilém Flusser, phenomenology of gestures",
+    "type": "视角",
+    "level": "个体、团队",
+    "tags": "手势、姿态现象学、技术媒介、电子病历、诊室沟通、屏幕",
+    "mechanism": "弗卢塞尔从身体或与身体相连的工具的动作出发，追问单靠物理因果未能说明的意义。分析时把动作放回器物、节奏和互动情境，考察它向他人表达了什么。",
+    "question": "医生把显示器转向患者这一动作，在什么情境下被体验为邀请讨论，又何时被理解为催促确认？",
+    "observe": "在模拟诊室中固定病情与显示内容，逐段标记转屏时点、视线和话轮变化。让双方回看同一片段并分别解释动作，保留彼此解读不一致的情况。",
+    "boundary": "不能据一个动作读出固定心理意图。若显示器位置受桌面布局限制，需区分物理约束与表达意义。",
+    "related": "087,083",
+    "source": "Vilém Flusser, Gestures",
+    "url": "https://www.upress.umn.edu/9780816691289/gestures/",
+    "group": "C 健康传播、信任与互动",
+    "need": "若医生转动屏幕的动作相同，患者却感到受邀或被催促，只数动作次数会遗漏姿态在具体情境里的意义。",
+    "use": "制作带时间标记的模拟门诊回看提纲，比对双方理解分歧最大的片段，再测试转屏前说明意图能否减少误解。"
+  },
+  {
+    "id": "047",
+    "name": "关怀政治理论",
+    "en": "Politics of care, caring democracy",
+    "type": "视角",
+    "level": "个体、政策、社会",
+    "tags": "特朗托、照护伦理、性别、无偿劳动、长期护理保险、照护公平、长护险、长期照护",
+    "mechanism": "采用特朗托的关怀民主视角，追问谁的需要得到承认、谁承担照护、谁有权评价结果。制度对资源与发言权的分配可能将劳动和风险集中在特定群体。",
+    "question": "长期护理保险增加上门服务后，家庭中哪些成员仍承担无偿协调工作，他们能否参与服务方案的调整？",
+    "observe": "用时间日记分别记录实际照护、候命与协调时数，按性别、收入及亲属关系比较。结合评估会议观察和受照护者访谈，核实谁能提出并改变服务安排。",
+    "boundary": "正式服务增加未必替代家庭劳动。需结合失能程度变化，并区分自愿保留的照护和缺乏替代选择的负担。",
+    "related": "041,060",
+    "source": "Joan C. Tronto, Caring Democracy: Markets, Equality, and Justice",
+    "url": "https://nyupress.org/9780814782781/caring-democracy/",
+    "group": "B 社会支持、照护与共同体",
+    "need": "若上门服务时数增加但家属负担未减，需要识别未被计价的协调劳动，并追问谁有权决定哪些需要值得保障。",
+    "use": "在服务评估中加入候命和协调时间，分别征求受照护者及照护者意见，复查调整排班后负担落在谁身上。"
+  },
+  {
+    "id": "048",
+    "name": "哈拉维的共生思维",
+    "en": "Donna Haraway, sympoiesis, making-with",
+    "type": "视角",
+    "level": "组织间、社会",
+    "tags": "共同生成、多物种、人与动物、同一健康、社区环境、责任分配",
+    "mechanism": "此处把共生思维理解为哈拉维的共同生成。人、其他物种、设施与环境在具体关系中彼此塑造，研究同时追问谁受益、谁承受损失、谁承担回应这些后果的责任。",
+    "question": "社区更新垃圾投放点后，居民、保洁人员与流浪动物的日常活动如何共同改变环境卫生问题的界定？",
+    "observe": "比较改造前后不同时间段的现场观察、维护日志与居民投诉，绘制人和动物的活动范围。追踪争议怎样改变设施位置及管理责任，并记录意见分歧。",
+    "boundary": "多物种依存可以伴随冲突。若要判断具体疾病风险，还需独立的流行病学证据，不能从共处现象推断。",
+    "related": "002,056",
+    "source": "Donna J. Haraway, Staying with the Trouble: Making Kin in the Chthulucene",
+    "url": "https://doi.org/10.1215/9780822373780",
+    "group": "K 社会结构、空间与权力关系",
+    "need": "当卫生设施改造改变动物活动并引发新的维护争议时，只研究居民态度会漏掉人与其他物种相互塑造的过程。",
+    "use": "用分时段活动图组织居民和保洁人员讨论，比较不同投放点布局下的重复清扫负担与人兽接触机会。"
+  },
+  {
+    "id": "049",
+    "name": "社会基线理论",
+    "en": "Social baseline theory (SBT)",
+    "type": "理论",
+    "level": "个体",
+    "tags": "社会支持、风险分担、负荷分担、陪诊、威胁感知、关系质量",
+    "mechanism": "人会把可信赖他人的可用性纳入日常资源预期。社会联结可通过分担风险与任务负荷，改变个体对情境威胁及所需努力的估计，关系质量会影响这种作用。",
+    "question": "模拟首次专科就诊时，知道熟悉的人可以随时提供帮助，会不会在实际求助前就降低预期负担？",
+    "observe": "在模拟任务中随机改变熟人能否即时响应的提示，保持流程难度与可用信息一致。先测预期努力和担忧，再记录实际求助与完成时间，另测关系质量。",
+    "boundary": "若差异只出现在陪同者真正代办之后，实际劳动分担足以解释。熟人在场也可能带来被评价的压力。",
+    "related": "018,078",
+    "source": "James A. Coan & David A. Sbarra, Social Baseline Theory: The Social Regulation of Risk and Effort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25825706/",
+    "group": "B 社会支持、照护与共同体",
+    "need": "若陪同者尚未提供实际帮助，参与者已感到任务更容易，就需要区分可依靠他人的预期与事后获得的帮助。",
+    "use": "在模拟就诊中分别设置可联系熟人和实际代办情境，比较求助前的预期努力与事后的实际耗时。"
+  },
+  {
+    "id": "050",
+    "name": "适应性结构理论",
+    "en": "Adaptive structuration theory (AST)",
+    "type": "理论",
+    "level": "团队、组织",
+    "tags": "适应性结构化、技术挪用、技术精神、电子交班、护理团队、信息系统",
+    "mechanism": "技术设计提供一定的规则、资源和使用取向。团队在互动中选择、解释和改用这些结构，并与既有规范结合，反复使用又可能巩固新的分工及沟通秩序。",
+    "question": "同一电子交班系统在不同病区为何分别演变为集体核对工具和护士长单向检查工具？",
+    "observe": "对照系统设计说明、权限配置和实际使用日志，跟踪上线初期至常规使用阶段谁能修改、谁会提问、谁负责确认。结合交班观察重建惯例形成的过程。",
+    "boundary": "先核实各病区的版本、默认权限和人手配置。若系统根本不允许双向操作，就难以将差异归于团队挪用。",
+    "related": "011,091",
+    "source": "Gerardine DeSanctis & Marshall Scott Poole, Capturing the Complexity in Advanced Technology Use: Adaptive Structuration Theory",
+    "url": "https://doi.org/10.1287/orsc.5.2.121",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "若病区使用相同系统且登录频率接近，交班方式却走向不同方向，技术接受程度无法解释团队怎样重塑规则。",
+    "use": "制作设计用途与实际用法对照表，针对单向检查较多的班组试设轮流确认环节，观察跨岗位提问与回应情况。"
+  },
+  {
+    "id": "051",
+    "name": "组织政治理论",
+    "en": "Organizational Politics",
+    "type": "视角",
+    "level": "团队、组织",
+    "tags": "科室联盟、议程设置、权力、医院预算、设备采购",
+    "mechanism": "组织内部各方的目标可能不同。资源稀缺、分配标准不明确时，谁掌握关键信息、能争取盟友或决定哪些方案上会，谁就更有机会影响分配结果。",
+    "question": "需求评分相近的科室中，哪些科室能让设备采购申请优先进入院务会议程？",
+    "observe": "追踪申请、初筛、上会与获批四个节点，纳入从未上会的申请。对照评分表、议程修订记录和不同科室访谈，查找会前动员及其发生时间。",
+    "boundary": "若采购顺序可由安全风险和设备停机时间解释，科室间的非正式联系就不足以证明存在政治运作。",
+    "related": "014,094",
+    "source": "Jeffrey Pfeffer，Managing With Power: Politics and Influence in Organizations",
+    "url": "https://www.gsb.stanford.edu/faculty-research/books/managing-power-politics-influence-organizations",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "科室申请条件相近却在上会前就分出先后时，分析谁控制议程，能揭示只研究最终表决会遗漏的筛选环节。",
+    "use": "若初筛阶段存在无法由评分解释的差异，可试行公开入围理由和复议渠道，跟踪同分申请的上会率差距。"
+  },
+  {
+    "id": "052",
+    "name": "资源编排理论",
+    "en": "Resource Orchestration Theory",
+    "type": "理论",
+    "level": "团队、组织",
+    "tags": "资源组合、能力形成、人员调配、县域医共体、远程影像",
+    "mechanism": "管理者通过获取和取舍资源、把互补资源组合成能力，再将能力投入具体任务，影响组织产出。即使投入相同，不同层级的协调方式也可能带来差异。",
+    "question": "配备相似的县域影像中心，为什么有的能稳定承担乡镇卫生院的夜间阅片？",
+    "observe": "对照设备清单、人员资质、联合培训和夜班排班表，按月追踪跨院调度规则实施前后的夜间报告时长及逾期比例，并核对同期送检量。",
+    "boundary": "若差异完全随新增医师数变化，而联合排班前后均无变化，应优先考虑资源总量不足。",
+    "related": "009,076",
+    "source": "David G. Sirmon 等，Resource Orchestration to Create Competitive Advantage: Breadth, Depth, and Life Cycle Effects",
+    "url": "https://doi.org/10.1177/0149206310385695",
+    "group": "E 组织战略、资源与合作网络",
+    "need": "同样的设备和人员投入带来不同的夜间服务能力时，需要查明哪些资源组合及调度方式把投入转化为实际服务。",
+    "use": "若报告积压集中在跨院交班时段，先试行联合排班和明确交接责任，按夜班追踪报告逾期率与人员加班时数。"
+  },
+  {
+    "id": "053",
+    "name": "声誉管理理论",
+    "en": "Bureaucratic Reputation / Organizational Reputation Management",
+    "type": "视角",
+    "level": "组织、政策",
+    "tags": "公共机构、技术声誉、程序公正、信息披露、药品监管",
+    "mechanism": "在公共管理研究中，声誉来自不同受众对机构绩效、技术能力、程序和道德表现的判断。机构可能优先回应最可能损害其关键声誉的质疑，以维持支持和自主性。",
+    "question": "药品监管机构面对专业团体与患者组织的质疑时，何时更强调技术依据，何时更强调程序透明？",
+    "observe": "按质疑来源和内容配对相似事件，编码首次回应时长、技术证据和程序信息。另测受众评价变化，区分机构想维护的形象与受众实际判断。",
+    "boundary": "规定必须披露的内容容易被误读为主动维护声誉。应检查同一披露规则下仍可自由选择的内容。",
+    "related": "004,019",
+    "source": "Daniel P. Carpenter 与 George A. Krause，Reputation and Public Administration",
+    "url": "https://doi.org/10.1111/j.1540-6210.2011.02506.x",
+    "group": "C 健康传播、信任与互动",
+    "need": "同样严重的质疑引来不同回应时，区分受众及其关注的声誉维度，有助于解释监管机构选择公开哪些信息。",
+    "use": "把质疑按技术依据和程序公正分类，分别试用证据摘要与决策过程说明，比较各受众的理解度及未解决疑问。"
+  },
+  {
+    "id": "054",
+    "name": "第二曲线理论",
+    "en": "The Second Curve",
+    "type": "视角",
+    "level": "组织",
+    "tags": "战略转型、早期投入、服务创新、康复医院、居家康复",
+    "mechanism": "这一管理比喻强调，在既有业务仍有余力时探索新路径，让旧业务为试错提供时间和资源。研究时需事先说明何为新路径、何时启动，以及用什么衡量转型。",
+    "question": "住院康复需求仍在增长时就试办居家康复，能否帮助医院在床位利用率回落后维持服务覆盖？",
+    "observe": "还原各院首次投入专岗、预算及服务试点的时间，把未成功项目也纳入。分别追踪两类服务的去重患者数、覆盖区域和总成本。",
+    "boundary": "事后挑选两段上升曲线容易产生幸存者偏差。支付政策放宽也可能同时带动试办与扩张。",
+    "related": "009,077",
+    "source": "Charles Handy，The Second Curve: Thoughts on Reinventing Society",
+    "url": "https://www.penguin.co.uk/books/420753/the-second-curve-by-charles-handy/9781473506138",
+    "group": "E 组织战略、资源与合作网络",
+    "need": "评估转型时若只比较新业务规模，便会忽略旧业务尚有余力时的投入如何为后续试错保留时间。",
+    "use": "用试点启动时间和资源消耗绘制转型时间线，分阶段设置续办条件，核查新增覆盖人数与原有服务流失量。"
+  },
+  {
+    "id": "055",
+    "name": "长尾理论",
+    "en": "The Long Tail",
+    "type": "视角",
+    "level": "组织、组织间",
+    "tags": "低频需求、需求聚合、搜索成本、互联网医院、罕见病",
+    "mechanism": "当展示、检索和匹配成本下降时，分散在各地的众多低频需求可能被汇集起来，形成可观的总量。转用于医疗服务时，仍须考虑专业人员时间与服务容量。",
+    "question": "互联网医院增加症状与专病匹配功能后，原先问诊量较低的专病门诊合计服务了更多患者吗？",
+    "observe": "按上线前问诊量划定低频门诊并固定名单，对照未升级平台，比较其累计独立患者数、占比、搜索至预约转化率，另查新增门诊贡献。",
+    "boundary": "头部门诊限号也会抬高尾部占比。若低频门诊的绝对服务量不变，难以支持需求被释放的解释。",
+    "related": "032,091",
+    "source": "Chris Anderson，The Long Tail",
+    "url": "https://www.wired.com/2004/10/tail/",
+    "group": "E 组织战略、资源与合作网络",
+    "need": "当平台总问诊量增长时，长尾视角能区分热门门诊扩张与分散的小众需求被更好匹配这两种来源。",
+    "use": "若低频专病的搜索放弃率偏高，可试点优化同义词检索，追踪固定门诊名单的独立患者增量和预约完成率。"
+  },
+  {
+    "id": "056",
+    "name": "共生理论",
+    "en": "Symbiosis in Interorganizational Relations",
+    "type": "视角",
+    "level": "组织间",
+    "tags": "共生单元、共生模式、互惠、医防协同、慢病管理",
+    "mechanism": "此处采用社会经济组织研究中的共生视角。先界定相互依存的单元与外部制度环境，再依据资源流向及各方持续获得的收益，区分双方均受益的互惠、一方受益而另一方基本无损的偏利，以及一方受益而另一方受损的寄生。互惠也可能不对称。",
+    "question": "疾控机构与社区卫生服务中心共管慢病时，什么样的信息交换能使双方都愿意持续投入？",
+    "observe": "沿转介与反馈记录追踪双向信息流，分别核算疾控机构核查工时、社区重复录入时间及服务改进，访谈双方在专项经费结束后是否继续参与。",
+    "boundary": "签约数量无法体现互惠。若一方只增加负担，且项目仅靠行政命令维持，互惠共生的解释就较弱。",
+    "related": "029,076",
+    "source": "袁纯清，《共生理论及其对小型经济的应用研究（上）》",
+    "url": "https://refo.cbpt.cnki.net/portal/journal/portal/client/paper/694b270dbf7a13b45df1f76e1477bef1",
+    "group": "E 组织战略、资源与合作网络",
+    "need": "医防机构共同签约却投入悬殊时，需要分别考察双方付出的工时和持续所得，才能解释合作为何难以维持。",
+    "use": "若社区承担重复录入而很少收到反馈，试行一次录入和双向回传，比较双方净工时及补助结束后的回传率。"
+  },
+  {
+    "id": "057",
+    "name": "多源流理论",
+    "en": "Multiple Streams Framework (MSF)",
+    "type": "框架",
+    "level": "政策",
+    "tags": "政策窗口、政策企业家、议程设置、长期护理保险、失能照护、长护险、长期照护",
+    "mechanism": "问题如何被认定、备选方案如何成熟、政治支持如何变化，分别构成问题流、政策流和政治流。政策企业家可能趁窗口开启将三者联结，推动议题进入决策议程。",
+    "question": "失能照护压力长期存在，为什么某市直到特定年份才把长期护理保险扩围列入决策议程？",
+    "observe": "分别追踪照护缺口指标、备选方案草稿和决策层优先事项，以正式会议议程为结果。寻找谁在何时把方案与问题联系起来，并对照此前未获采纳的提案。",
+    "boundary": "上级已明确规定启动时间时，地方窗口的解释空间有限。列入议程也不能直接说明实施成效。",
+    "related": "058,059",
+    "source": "John W. Kingdon，Agendas, Alternatives, and Public Policies",
+    "url": "https://www.pearson.com/en-gb/subject-catalog/p/agendas-alternatives-and-public-policies-update-edition-with-an-epilogue-on-health-care-pearson-new-international-edition/P200000004628/9781292053875",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "失能照护缺口多年未变而议程突然推进时，考察备选方案和政治支持如何相遇，能补足需求解释缺失的时间信息。",
+    "use": "把三条时间线并排，识别此前提案停滞的环节。若缺少可行方案，优先补齐扩围测算和备选筹资安排。"
+  },
+  {
+    "id": "058",
+    "name": "倡导联盟框架",
+    "en": "Advocacy Coalition Framework (ACF)",
+    "type": "框架",
+    "level": "组织间、政策",
+    "tags": "政策信念、联盟协调、政策学习、控烟立法、利益相关者",
+    "mechanism": "在同一政策子系统中，共享政策核心信念且持续协调行动的参与者可能形成联盟。政策学习、外部冲击与联盟间资源变化，会影响政策工具调整和更深层的政策变迁。",
+    "question": "城市控烟条例多轮修订期间，哪些团体持续协同行动，又有哪些争议因新证据而出现立场变化？",
+    "observe": "按年度整理听证记录、联合声明和草案，分开编码价值主张与实际合作。追踪新证据被谁引用、是否引起立场调整及具体条款变化。",
+    "boundary": "相似发言不足以识别联盟。若各方仅照抄同一通知，且找不到持续协调的证据，应保留独立响应这一解释。",
+    "related": "007,057",
+    "source": "Paul A. Sabatier，An Advocacy Coalition Framework of Policy Change and the Role of Policy-Oriented Learning Therein",
+    "url": "https://doi.org/10.1007/BF00136406",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "控烟政策跨越多轮修订时，仅按组织身份分类会遗漏跨部门联盟，也难区分短期赞同与持续的政策学习。",
+    "use": "将联合行动网络与条款立场变化对照，对已有共同证据基础的争议先组织技术讨论，记录建议进入草案的情况。"
+  },
+  {
+    "id": "059",
+    "name": "间断平衡理论",
+    "en": "Punctuated Equilibrium Theory (PET) in Public Policy",
+    "type": "理论",
+    "level": "政策",
+    "tags": "政策突变、注意力、决策场所、公共卫生预算、精神卫生",
+    "mechanism": "有限注意力和制度摩擦让许多政策长期只作小幅调整。问题形象改变、参与者范围扩大或议题转入新的决策场所时，正反馈可能放大变化，打破原有平衡。",
+    "question": "精神卫生支出多年小幅波动后突然增加，是否与议题从专科服务转向社会保障并进入更高层决策有关？",
+    "observe": "统一多年预算科目和价格口径，比较各类支出变动的分布，定位异常增幅。回查此前议程、媒体表述和决策权限变化，并选取未突增地区对照。",
+    "boundary": "会计科目合并、一次性建设拨款或极低基数均可制造跳跃。单个异常年份不足以识别反馈机制。",
+    "related": "057,094",
+    "source": "Frank R. Baumgartner 与 Bryan D. Jones，Agendas and Instability in American Politics",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/A/bo6763995.html",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "长期稳定与少数大幅变动同时出现时，年度均值难以揭示决策场所改变后，注意力怎样集中并放大预算调整。",
+    "use": "建立同口径预算变动图，标出异常年份及议程变化，选取稳定年份作对照，追查新增经费属于一次性还是持续性安排。"
+  },
+  {
+    "id": "060",
+    "name": "公共价值管理",
+    "en": "Public Value Management (PVM)",
+    "type": "视角",
+    "level": "组织间、政策、社会",
+    "tags": "公共价值、协商、问责、急救站点、健康公平",
+    "mechanism": "多方通过公共讨论界定哪些服务结果值得追求，再通过跨组织协作、资源配置与问责兑现承诺。评价时要呈现价值冲突、受影响群体的发言权和利益分配。",
+    "question": "急救站点重划时，偏远社区对最长等待时间的诉求如何影响原先只追求平均响应速度的方案？",
+    "observe": "比较公众咨询前后的候选图、选址权重和预算，核对意见采纳理由。按地区报告响应时间中位数和第九十分位数，检查未参会社区的变化。",
+    "boundary": "参会者可能无法代表偏远居民。若关键决策早于协商，须另查用地限制或财政约束如何决定选址。",
+    "related": "015,029",
+    "source": "Gerry Stoker，Public Value Management: A New Narrative for Networked Governance?",
+    "url": "https://doi.org/10.1177/0275074005282583",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "不同选址方案平均响应时间相近，却让偏远居民承担不同代价时，需要讨论谁能界定公平目标和影响权重。",
+    "use": "向各社区同时展示平均响应时间和等待最久人群的情况，试算不同公平权重下的站点布局，公开取舍及意见处理结果。"
+  },
+  {
+    "id": "061",
+    "name": "计算政治学/计算公共政策",
+    "en": "Computational Political Science / Computational Public Policy",
+    "type": "研究领域",
+    "level": "政策、社会",
+    "tags": "文本分析、政策扩散、网络分析、医保政策、异地就医",
+    "mechanism": "该领域运用计算方法从文本、关系或行为记录中测量政策现象。以政策扩散为例，文本借用可作为学习的线索，仍需另行提出传播机制并验证测量是否有效。",
+    "question": "各地异地就医结算细则新增的条款，有多少可能源自邻近地区的政策经验？",
+    "observe": "收集带生效日和修订记录的地方文本，剔除上级统一模板，人工复核相似条款的抽样结果。结合时间先后与考察记录，区分借鉴和同步起草。",
+    "boundary": "文本相似度可能来自共同起草单位。未排除统一范本和同期政策冲击时，不宜据此推断地区间学习。",
+    "related": "007,032",
+    "source": "Justin Grimmer 与 Brandon M. Stewart，Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts",
+    "url": "https://doi.org/10.1093/pan/mps028",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "当跨地政策版本多到难以逐篇比对时，计算方法可定位罕见条款的传播顺序，为后续核查政策学习缩小范围。",
+    "use": "生成带出处和日期的相似条款清单，抽查误判与漏判，再选择疑似借鉴及独立起草的地区开展过程访谈。"
+  },
+  {
+    "id": "062",
+    "name": "阶段启发理论",
+    "en": "Stages Heuristic / Policy Cycle",
+    "type": "框架",
+    "level": "政策",
+    "tags": "政策周期、政策制定、执行偏差、政策评估、家庭病床",
+    "mechanism": "把议程设置、方案形成、决策、执行和评估作为整理材料的分析环节，便于追踪责任和信息流转。实际过程可能重叠、跳跃或反复，阶段划分本身不能解释因果。",
+    "question": "家庭病床政策中，服务对象的资格界定在哪些环节发生改变，基层反馈如何进入下一轮修订？",
+    "observe": "对照征求意见稿、正式文件、操作手册和退件记录，逐条标注资格变化、修改者和理由。用时间线记录执行先于正式修订的情形。",
+    "boundary": "若要解释谁促成修改，仍需检验一线裁量或部门协商等机制。不能因两份文件先后出现便断言前者导致后者。",
+    "related": "057,073",
+    "source": "Zdravko Petak，The Stages Heuristic in Public Policy: Advantages and Limitations of the Policy Cycle Approach",
+    "url": "https://doi.org/10.20901/an.20.12",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "实际准入门槛与正式文件不同却不清楚从何时出现时，分环节整理材料能定位改动发生在起草、发文还是经办阶段。",
+    "use": "制作资格条款版本对照表。若变化始于经办手册，优先复核该版本的解释依据并追踪同类申请退件率。"
+  },
+  {
+    "id": "063",
+    "name": "价值网模型",
+    "en": "Value Net Model / Co-opetition",
+    "type": "模型",
+    "level": "组织、组织间",
+    "tags": "竞合关系、互补者、价值创造、居家护理、康复服务",
+    "mechanism": "围绕一家组织识别服务对象、供应方、竞争者和互补者。某一方加入后若能提高另一方服务对使用者的价值，就存在互补关系。同一机构在不同业务上可能兼具几种角色。",
+    "question": "社区护理站与康复机构既争取同一批出院患者，又能否通过联合上门服务提高患者的持续使用意愿？",
+    "observe": "按业务绘制参与者关系，比较费用相近的单项与组合服务选择。收集患者对各项服务的单独评价与组合评价，追踪转介方向和后续续约。",
+    "boundary": "打包优惠、独家转介或报销资格差异也能提高续约率。只观察合作协议，无法识别互补价值。",
+    "related": "015,026",
+    "source": "Adam Brandenburger 与 Barry Nalebuff，The Right Game: Use Game Theory to Shape Strategy",
+    "url": "https://hbr.org/1995/07/the-right-game-use-game-theory-to-shape-strategy",
+    "group": "E 组织战略、资源与合作网络",
+    "need": "护理站与康复机构既争取同一患者又能共同提供服务时，单看竞争关系容易遗漏不同业务间的互补收益。",
+    "use": "按服务项目绘制价值网，挑选互补性强的项目试办联合预约，保留单项选择，比较同价条件下的持续使用率。"
+  },
+  {
+    "id": "064",
+    "name": "行为公共政策",
+    "en": "Behavioural Public Policy / Behavioral Public Policy",
+    "type": "研究领域",
+    "level": "个体、政策",
+    "tags": "选择架构、行为洞察、行政负担、医保续保、助推",
+    "mechanism": "将行为科学用于政策设计与评估。先识别目标行为及阻碍，再判断注意力、理解成本或办理摩擦等具体机制能否改变，并同时考察自主选择、分配后果与执行成本。",
+    "question": "医保续保通知中的分步说明能否减少因材料准备错误而中断参保的情况？",
+    "observe": "在保留相同权利告知和渠道的前提下，随机比较常规通知与分步版。记录理解正确率、材料退回率和如期续保率，分层检查数字工具使用困难者的结果。",
+    "boundary": "无力缴费、资格变化等约束无法靠措辞解决。若理解并未改善，续保变化也可能只来自提醒次数。",
+    "related": "003,098",
+    "source": "OECD，Tools and Ethics for Applied Behavioural Insights: The BASIC Toolkit",
+    "url": "https://doi.org/10.1787/9ea76a8f-en",
+    "group": "A 健康行为、动机与决策",
+    "need": "续保人愿意参保也有支付能力却反复退件时，分析理解成本和办理摩擦有助于找出宣传覆盖率无法解释的障碍。",
+    "use": "先在小范围比较分步通知与原版通知，检查材料退回率、按期续保率以及数字工具使用困难者的完成差距。"
+  },
+  {
+    "id": "065",
+    "name": "制度创业理论",
+    "en": "Institutional Entrepreneurship",
+    "type": "理论",
+    "level": "个体、组织、组织间",
+    "tags": "制度变迁、行动者、合法性、资源动员、专科护理",
+    "mechanism": "身处既有制度中的行动者可能凭借自身位置发现变革机会，提出有别于现行惯例的安排，争取支持并动员资源，推动新规则获得认可并持续实施。",
+    "question": "专科护士如何把少数人的出院准备服务试点转化为全院认可的岗位职责？",
+    "observe": "追踪提案版本、科室反对意见、培训预算和岗位文件。比较获得制度认可和停留在试点的项目，并观察最初推动者离开后规则能否延续。",
+    "boundary": "若只是执行既定的上级指令，需说明本地行动者究竟改变了哪一项既有规则，才有理由讨论制度创业。",
+    "related": "020,099",
+    "source": "Julie Battilana、Bernard Leca 与 Eva Boxenbaum，How Actors Change Institutions: Towards a Theory of Institutional Entrepreneurship",
+    "url": "https://doi.org/10.5465/19416520903053598",
+    "group": "J 制度变迁、职业场域与组织逻辑",
+    "need": "创新项目在试点中表现良好却未成为正式岗位时，分析谁争取认可、改变规则，可解释从尝试到制度化的落差。",
+    "use": "梳理岗位审批中尚未解决的职责与预算争议，试行书面授权及交接方案，追踪负责人更换后的服务延续率。"
+  },
+  {
+    "id": "066",
+    "name": "可持续发展治理",
+    "en": "Governance for Sustainable Development / SDG Governance",
+    "type": "研究领域",
+    "level": "组织间、政策、社会",
+    "tags": "可持续发展目标、跨部门治理、代际公平、绿色医院、医疗可及性",
+    "mechanism": "考察治理安排如何协调健康、环境、社会公平与财务可持续性等目标。重点识别谁有权设定目标、谁承担跨期成本，以及监测和问责如何促成纠偏。",
+    "question": "县域检验服务集中化能否在减少资源消耗的同时，避免把额外出行成本转给偏远居民？",
+    "observe": "把实验室能耗、样本运输和患者往返纳入同一核算边界。同步追踪每次有效检验成本、等待时间和分地区利用率，核对负面反馈是否引发调整。",
+    "boundary": "机构内部节能可能伴随院外运输增加。若缺少完整核算边界和群体分布，无法判断整体收益及其公平性。",
+    "related": "029,060",
+    "source": "联合国，Transforming Our World: The 2030 Agenda for Sustainable Development",
+    "url": "https://sdgs.un.org/2030agenda",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "机构降耗可能把交通负担转给偏远居民。跨目标和跨群体核算能识别医院账面节约掩盖的社会成本。",
+    "use": "把患者往返、运输和实验室能耗合并测算。若偏远地区利用率下降，比较保留本地采样点与增设接驳服务的成本。"
+  },
+  {
+    "id": "067",
+    "name": "智能代理治理",
+    "en": "Governance of Agentic AI Systems / AI Agent Governance",
+    "type": "研究领域",
+    "level": "组织、组织间、政策",
+    "tags": "人工智能、智能体、委托权限、人工复核、审计追踪、预约管理、AI",
+    "mechanism": "此处关注能自主分解目标并调用工具的人工智能代理。研究应区分开发、部署和使用者的职责，考察权限范围、执行前确认、日志和中止能力如何限制错误扩散。",
+    "question": "医院改约代理在取消原号前要求患者确认，能否减少误取消，又会给哪些人带来额外操作负担？",
+    "observe": "在合成预约记录上模拟歧义请求，对比不同权限设置下的误取消率、任务完成率、人工接管次数与恢复时间。结合可用性测试核查确认是否真正可理解。",
+    "boundary": "单纯生成答复而无执行权限的系统不涉及同类操作风险。若错误源于号源同步延迟，应单独评估接口。",
+    "related": "008,081",
+    "source": "Yonadav Shavit 等，Practices for Governing Agentic AI Systems（白皮书）",
+    "url": "https://cdn.openai.com/papers/practices-for-governing-agentic-ai-systems.pdf",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "当系统能直接取消预约时，答复准确率无法反映执行错误的后果，必须查明谁有操作权限及何时仍能中止。",
+    "use": "在模拟环境比较执行前确认和人工接管规则，按误取消率、恢复时间与用户额外操作量确定哪些步骤保留人工复核。"
+  },
+  {
+    "id": "068",
+    "name": "补偿性控制理论",
+    "en": "Compensatory Control Theory",
+    "type": "理论",
+    "level": "个体、社会",
+    "tags": "个人控制感、秩序需求、不确定性、就医排队、统一调度",
+    "mechanism": "当个人控制感受损时，人们可能转而依赖能够提供秩序与可预测性的外部系统，从而缓解对随机性的担忧。这种补偿取决于外部系统是否被认为有能力维持秩序。",
+    "question": "在等待时长相同的情况下，难以掌握就诊进度的患者是否更愿意接受统一排队规则？",
+    "observe": "用模拟候诊场景分别改变自主安排空间和调度规则的可预测性，测量个人控制感、秩序感与规则支持度，并区分预期等候时长的影响。",
+    "boundary": "若受试者仅在承诺缩短等候时支持统一调度，效率偏好就比心理补偿更能解释其选择。",
+    "related": "069,010",
+    "source": "Aaron C. Kay 等，God and the Government: Testing a Compensatory Control Mechanism for the Support of External Systems",
+    "url": "https://doi.org/10.1037/0022-3514.95.1.18",
+    "group": "A 健康行为、动机与决策",
+    "need": "当等候时间和预期收益相同，患者仍更支持统一排队规则时，控制感受损后的秩序需求提供了可检验的解释。",
+    "use": "试用进度可见和规则可预测两种候诊界面，分别比较控制感、规则接受度及实际等候时长，识别最有用的信息。"
+  },
+  {
+    "id": "069",
+    "name": "系统正当化理论",
+    "en": "System Justification Theory (SJT)",
+    "type": "理论",
+    "level": "个体、社会",
+    "tags": "制度正当化、刻板印象、分配公平、医保待遇、健康不平等",
+    "mechanism": "人们有时会为既有社会安排辩护，即使自身群体处于不利位置。刻板印象或关于应得性的叙述可能把群体间的差异解释为合理，从而降低对变革的支持。",
+    "question": "同一套医保待遇差异被描述为现行安排或新提案时，受益较少者对公平性的判断会改变吗？",
+    "observe": "随机呈现利益分配相同而制度沿革不同的情境，测量公平判断、应得性归因和改革意愿。访谈中区分对制度的认可、对调整成本的担忧与无力改变的感受。",
+    "boundary": "沉默和服从都不能直接代表认同。若消除转换成本后差异消失，应优先考虑现实利益和风险顾虑。",
+    "related": "068,020",
+    "source": "John T. Jost 与 Mahzarin R. Banaji，The Role of Stereotyping in System-Justification and the Production of False Consciousness",
+    "url": "https://doi.org/10.1111/j.2044-8309.1994.tb01008.x",
+    "group": "A 健康行为、动机与决策",
+    "need": "受益较少者也认同待遇差异时，单看自身利益不足以解释其判断，需区分制度正当化、改革风险与无力改变。",
+    "use": "设计匿名的现行制度与新提案对照问卷，分开询问公平判断和转换成本，避免把未提出异议的群体统计为支持者。"
+  },
+  {
+    "id": "070",
+    "name": "动态前景理论",
+    "en": "Dynamic Prospect Theory",
+    "type": "模型",
+    "level": "个体",
+    "tags": "风险决策、概率加权、预测误差、强化学习、医保方案",
+    "mechanism": "此处选用 Tymula 等的逐次学习模型。决策者根据实际结果与预期的偏差调整后续选择中的概率权重。其他动态扩展可能改变参照点，使用前应说明更新的是哪个参数。",
+    "question": "在重复模拟医保方案选择中，意外发生的高额自付会不会改变下一轮对低概率支出的权重？",
+    "observe": "在实验中明确各方案概率，随机安排反馈顺序，逐轮记录预期、实际支出与后续选择。用留出轮次比较静态前景模型、动态加权模型和单纯学习模型的预测。",
+    "boundary": "原研究采用赌博任务。模拟医保选择还需排除预算收紧和对概率信息理解改变，不能直接外推实际参保行为。",
+    "related": "064,096",
+    "source": "Agnieszka Tymula 等，Dynamic Prospect Theory: Two Core Decision Theories Coexist in the Gambling Behavior of Monkeys and Humans",
+    "url": "https://doi.org/10.1126/sciadv.ade7972",
+    "group": "A 健康行为、动机与决策",
+    "need": "面对相同概率和支出方案，人们的选择随上次意外结果改变时，静态偏好模型可能遗漏逐轮学习过程。",
+    "use": "给医保选择实验增加重复反馈环节，保留部分轮次检验预测，只有动态模型稳定改善预测时才采用额外参数。"
+  },
+  {
+    "id": "071",
+    "name": "压力型体制理论",
+    "en": "Pressurized System / Pressure-Based Governance in China",
+    "type": "视角",
+    "level": "组织、政策",
+    "tags": "目标责任制、层层加码、绩效考核、基层卫生、家庭医生签约、履约率、签约率",
+    "mechanism": "在中国基层治理研究中，上级把任务量化分解并逐层下达，再以限期考核和奖惩传导压力。基层可能把有限时间集中于容易计数的任务，改变各项服务的实际优先级。",
+    "question": "家庭医生签约率与考核挂钩后，基层团队会如何在新增签约与老患者履约之间分配时间？",
+    "observe": "比对县、乡和团队三级责任书中的目标及奖惩，按月核对签约日期、服务工时和真实随访记录。比较考核权重调整前后及不同团队的变化。",
+    "boundary": "季度末集中录入也会形成签约高峰。若实际服务时间和任务次序未变，不能由报表峰值推断目标替代。",
+    "related": "072,073",
+    "source": "荣敬本等，《从压力型体制向民主合作体制的转变：县乡两级政治体制改革》",
+    "url": "https://ci.nii.ac.jp/ncid/BA42384070",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "签约率达标却挤占随访时间时，沿层级追查任务和奖惩，能识别一线偏移究竟在哪一级的指标设计中形成。",
+    "use": "若新增签约奖励挤压履约，可试行加入抽样核实的服务完成指标，同时跟踪签约覆盖、随访工时和填报负担。"
+  },
+  {
+    "id": "072",
+    "name": "运动式治理理论",
+    "en": "Campaign-Style Governance / Campaign-Style Mobilization",
+    "type": "视角",
+    "level": "组织间、政策",
+    "tags": "运动型治理、集中动员、专项整治、常规监管、医保基金监管",
+    "mechanism": "在常规治理受阻时，上级可能通过集中动员、临时调配人员和强化督办打破原有工作节奏。分析要同时关注集中行动的即时效果及其与日常机制的衔接。",
+    "question": "医保基金专项整治结束后，哪些地方把临时形成的跨部门核查做法保留为日常流程？",
+    "observe": "把动员前、集中检查期和退出后分别标记，比较联合核查频次、复核处理时长及按抽查量计算的违规发现率，查验常设岗位与预算是否保留。",
+    "boundary": "检查量上升会机械地增加发现数。若没有临时调度或权责变化，还要考虑常规审计周期的影响。",
+    "related": "071,075",
+    "source": "周雪光，《运动型治理机制：中国国家治理的制度逻辑再思考》",
+    "url": "https://web.stanford.edu/~xgzhou/zhou_12_campaign_CH.pdf",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "整治期联合核查增加而结束后回落时，须区分临时动员与常规能力提升，才能解释哪些改进能够延续。",
+    "use": "把整治期间有效的协作流程转为固定联络岗位和定期复核，比较专项结束后的核查时长与按抽查量计算的发现率。"
+  },
+  {
+    "id": "073",
+    "name": "街头官僚理论",
+    "en": "Street-Level Bureaucracy (SLB)",
+    "type": "理论",
+    "level": "个体、组织",
+    "tags": "基层执行、自由裁量、应对策略、医疗救助、窗口服务、家庭医生履约",
+    "mechanism": "直接面对公众的一线人员在任务繁重、资源不足和目标含混时，常借助分类、简化或排序处理个案。其裁量与应对惯例会改变公众实际得到的服务。",
+    "question": "申请人材料缺项相同，为什么有的医疗救助窗口允许后补，有的要求重新排队申请？",
+    "observe": "在相同正式规则下，以标准化案例访谈经办人员，结合窗口观察和去标识化退件记录，比较不同时段的排队压力、补件处理方式与申请完成率。",
+    "boundary": "若系统强制拦截且一线人员无权放行，差异可能来自软件版本或配套细则，不能归为个人裁量。",
+    "related": "071,062",
+    "source": "Michael Lipsky，Street-Level Bureaucracy: Dilemmas of the Individual in Public Services",
+    "url": "https://www.russellsage.org/publications/book/street-level-bureaucracy",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "同样的申请材料在不同窗口得到不同处理时，分析一线裁量和工作压力能揭示正式政策文本遗漏的实际门槛。",
+    "use": "若高峰期补件尺度差异明显，可试行缺项清单和疑难件复核，跟踪不同窗口的退件差距与申请人往返次数。"
+  },
+  {
+    "id": "074",
+    "name": "国家能力理论",
+    "en": "State Capacity",
+    "type": "视角",
+    "level": "政策、社会",
+    "tags": "财政汲取、行政执行、基层覆盖、公共卫生服务、地区差异",
+    "mechanism": "国家能力涉及动员资源、执行政策和实施强制等不同维度。卫生服务研究可聚焦财政与行政执行能力，区分政府是否有意愿采取行动，以及是否有能力把决定落实到基层。",
+    "question": "在基本公共卫生服务目标相近的地区，既有财政与行政能力如何影响补助资金到达乡镇的速度？",
+    "observe": "用政策实施前的财政收入稳定性、基层财务岗位空缺和跨部门核验时长表征地方能力，逐笔追踪拨付节点，另行记录政策优先级和地理障碍。",
+    "boundary": "地方执行指标只覆盖部分国家能力。以拨款速度同时定义能力和证明能力的作用，会造成循环论证。",
+    "related": "071,075",
+    "source": "Jonathan K. Hanson 与 Rachel Sigman，Leviathan’s Latent Dimensions: Measuring State Capacity for Comparative Political Research",
+    "url": "https://doi.org/10.1086/715066",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "服务目标一致但资金到达速度不同，需要区分政府是否愿意优先办理和是否具备财政、人员及核验能力。",
+    "use": "按拨付节点定位延误。若核验环节岗位空缺最突出，试行跨乡镇共享审核人员，追踪资金到达时间及差错率。"
+  },
+  {
+    "id": "075",
+    "name": "碎片化权威理论",
+    "en": "Fragmented Authoritarianism (FA)",
+    "type": "模型",
+    "level": "组织间、政策",
+    "tags": "碎片化威权主义、条块关系、部门协商、医养结合、医保支付",
+    "mechanism": "这一模型源于中国政策过程研究。统一层级之下，审批权、预算和专业管理权可能分散于不同部门与层级，使执行依赖协商、资源交换和妥协。应用前需核实具体时期的权限配置。",
+    "question": "同一项医养结合试点中，为什么有的机构已取得服务资质，医保结算却迟迟不能启动？",
+    "observe": "分别列出民政、卫生健康、医保等部门在当地的实际权限，对照会签意见、预算承担方和试点时间线，寻找哪个环节需要谁让步才能继续。",
+    "boundary": "跨部门参与本身不表示权威碎片化。若责任清楚且没有协商僵局，延误也可能来自系统对接或人手不足。",
+    "related": "027,074",
+    "source": "Kenneth G. Lieberthal，Introduction: The “Fragmented Authoritarianism” Model and Its Limitations",
+    "url": "https://publishing.cdlib.org/ucpressebooks/public/book/bureaucracy-politics-and-decision-making-in-post-mao-china.html",
+    "group": "G 卫生政策过程与基层执行",
+    "need": "当多部门都支持试点却无人能单独启动结算时，分析审批权和预算归属有助于定位反复协商的具体原因。",
+    "use": "列出各项决定的授权者、付款方与会签方，针对责任交叉处试行并联审核，比较退回次数和首次结算所需天数。"
+  },
+  {
+    "id": "076",
+    "name": "基于资源的战略联盟理论",
+    "en": "Resource-Based Theory of Strategic Alliances",
+    "type": "理论",
+    "level": "组织、组织间",
+    "tags": "医联体、医共体、专科联盟、资源互补、远程会诊、资源依赖",
+    "mechanism": "机构可以借联盟使用自身难以取得的资源，同时保留对核心资源的控制。成员带入什么、对方是否需要、资源能否在合作中真正调动，决定联盟的价值与风险。",
+    "question": "县医院硬件相近，为何只有部分医院能从专科联盟获得稳定的远程会诊支持？",
+    "observe": "把各院稀缺专科、可排班时段和设备列成互补矩阵。将协议承诺与实际排班、请求响应时长及取消记录对照，访谈双方为何愿意继续投入。",
+    "boundary": "若合作完全取决于行政指定和考核，资源互补对排班没有新增解释力，优先检查行政约束。",
+    "related": "052,021",
+    "source": "Das 与 Teng，A Resource-Based Theory of Strategic Alliances",
+    "url": "https://doi.org/10.1177/014920630002600105",
+    "group": "E 组织战略、资源与合作网络",
+    "need": "协议数量看不出联盟价值。当硬件相近而会诊支持差异很大时，需要解释成员为何愿意把稀缺资源交给对方使用。",
+    "use": "把新增设备与购买稳定专家时段列为两个方案。先试共享排班，按专科核算按约响应比例和取消后补位时间。"
+  },
+  {
+    "id": "077",
+    "name": "路径构造理论",
+    "en": "Path Creation",
+    "type": "视角",
+    "level": "组织、组织间、政策",
+    "tags": "路径创造、路径依赖、制度变迁、家庭病床、医保结算、试点",
+    "mechanism": "行动者在既有规则中识别例外，争取伙伴、改变工具和预期，逐步让新做法可重复。追溯哪些偏离得到支持、如何产生后续承诺，可以解释旧路径怎样被改写。",
+    "question": "家庭病床试点怎样从少数团队临时协调，变成可跨机构复用的结算路径？",
+    "observe": "按时间对齐首次例外审批、参与单位、系统字段变更和常规结算量。同期找一个中途停办的试点，追问哪项承诺未能兑现。",
+    "boundary": "仅凭政策前后差异不能认定主动塑造。若所有地区均由统一新规同时切换，需另找地方能动性的证据。",
+    "related": "065,033",
+    "source": "Garud、Kumaraswamy 与 Karnøe，Path Dependence or Path Creation?",
+    "url": "https://doi.org/10.1111/j.1467-6486.2009.00914.x",
+    "group": "J 制度变迁、职业场域与组织逻辑",
+    "need": "制度沿革能说明旧流程为何稳定，却难解释少数团队怎样把一次例外做成后人能反复使用的安排。",
+    "use": "把可复制的审批条件、结算字段和责任人整理成试点清单，在第二家机构跟踪首次结算用时和人工协调次数。"
+  },
+  {
+    "id": "078",
+    "name": "社会资本理论",
+    "en": "Social Capital",
+    "type": "理论",
+    "level": "个体、组织间、社会",
+    "tags": "互惠、信任、网络、社区健康、转介、独居老人",
+    "mechanism": "关系网络可提供信息、互惠义务与可执行的规范。研究时分开看一个人认识谁、能够实际获得哪些帮助，以及网络如何排除没有关系的人。",
+    "question": "同等行动能力下，独居老人能否通过邻里关系获得社区转介所需的陪伴？",
+    "observe": "用姓名生成法询问遇事可联系谁，去标识记录关系类型、最近一次求助和回应。把潜在支持与实际陪诊分开，再看转介完成与否。",
+    "boundary": "高收入既有利于维护关系也能购买陪伴服务。若帮助全来自付费渠道，不能把网络规模直接解释为互惠。",
+    "related": "079,049",
+    "source": "Coleman，Social Capital in the Creation of Human Capital",
+    "url": "https://doi.org/10.1086/228943",
+    "group": "B 社会支持、照护与共同体",
+    "need": "独居状况相同，能够调动的帮助未必相同。要解释谁能把关系转化为陪诊机会，须测量实际可用的网络资源。",
+    "use": "让社区转介人员识别“有联系人但无人能陪”的老人，试配志愿服务，跟踪陪诊兑现率及不同网络规模人群的完成差距。"
+  },
+  {
+    "id": "079",
+    "name": "共同体理论",
+    "en": "Community / Sense of Community",
+    "type": "视角",
+    "level": "个体、社会",
+    "tags": "共同体感、社区参与、归属、居民议事、患者互助、慢病小组",
+    "mechanism": "共同体有多条理论传统。本卡选用心理学的共同体感，考察成员资格、相互影响、需求满足与共同情感联结，解释成员为何愿意持续承担公共事务。",
+    "question": "慢病互助小组取消积分后，哪些成员仍愿意组织活动？",
+    "observe": "分开询问有无发言权、建议被采纳的经历、得到的互助及共同记忆，对照积分取消前后的组织者名单。访谈退出者，防止只看最活跃成员。",
+    "boundary": "辖区内居住不等于归属。若留任主要依靠交通补贴或照护刚需，可先用成本和服务需求解释。",
+    "related": "078,010",
+    "source": "McMillan 与 Chavis，Sense of Community: A Definition and Theory",
+    "url": "https://www.drdavidmcmillan.com/sense-of-community/sense-of-community-a-definition-and-theory",
+    "group": "B 社会支持、照护与共同体",
+    "need": "社会资本可以解释谁提供帮助。当可得的帮助差不多，仍有人愿意为小组付出时，成员归属与影响力值得单独考察。",
+    "use": "试行轮值主持和提案反馈，观察首次发言者、主动接手任务者和三个月后仍参与的成员比例，另访退出者。"
+  },
+  {
+    "id": "080",
+    "name": "量子领导力理论",
+    "en": "Quantum Leadership in Health Care",
+    "type": "视角",
+    "level": "团队、组织",
+    "tags": "护理管理、领导力、复杂性、分权、排班、护理团队",
+    "mechanism": "在卫生领导力著作中，这个名称常用来讨论相互依赖、不确定性和分散决策。可把它转写成授权边界、跨岗反馈和协调速度等命题，物理学术语本身不能提供管理因果证据。",
+    "question": "面对临时缺岗，授权护士长与相邻病区协商能否减少反复请示？",
+    "observe": "重建每次缺岗的处置过程，记录授权范围、沟通对象、批准轮次和补位时长。比较人员储备相近的病区，同时观察是否将压力转嫁给支援病区。",
+    "boundary": "如果一般的授权或复杂性领导理论已经覆盖全部预测，保留那些更清楚的概念，无需追加量子类比。",
+    "related": "100,001",
+    "source": "Albert 等，Quantum Leadership: Creating Sustainable Value in Health Care",
+    "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101768469",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "当常规层级图解释不了临时协调，可借这一视角提出授权问题。若只检验审批层级，直接使用分权概念已足够。",
+    "use": "写明病区可自行协调的范围与升级条件，试行跨岗协商，同时看补位时长、加班和支援病区的缺岗情况。"
+  },
+  {
+    "id": "081",
+    "name": "人机回圈治理",
+    "en": "Human-in-the-Loop Governance / Human Oversight",
+    "type": "框架",
+    "level": "个体、组织、政策",
+    "tags": "人工智能、AI、人工复核、人在回路、医保审核、自动化偏误、申诉、人机协同、HITL",
+    "mechanism": "把人安排在决策链中，只有当复核者能取得独立信息、有时间判读、有权推翻建议且可追踪责任时，才可能形成实质监督。应区分点选确认与独立判断。",
+    "question": "医保智能审核上线后，工作人员能否识别并纠正系统误拒的申请？",
+    "observe": "用脱敏、已有独立复核结果的案例，随机比较先看原始材料与先看算法建议的判断。记录误拒纠正率、误改率、用时、理由及申诉结果。",
+    "boundary": "低推翻率也可能来自算法准确率较高。需在有独立参照的错误案例中评估纠偏，并考虑复核工作量。",
+    "related": "008,067",
+    "source": "Green，The Flaws of Policies Requiring Human Oversight of Government Algorithms",
+    "url": "https://arxiv.org/abs/2109.05067",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "制度写有人工复核仍可能无人纠错。研究责任是否真正落实，必须拆开信息可得性、复核权限和时间约束。",
+    "use": "抽取一批已知误判的历史案例，测试先独立判断再展示建议的流程，比较纠错、误改和额外用时。"
+  },
+  {
+    "id": "082",
+    "name": "拓展-建构理论",
+    "en": "Broaden-and-Build Theory of Positive Emotions",
+    "type": "理论",
+    "level": "个体、团队",
+    "tags": "积极情绪、积极情感、心理资源、护理、同伴支持、职业健康",
+    "mechanism": "积极情绪可能短时拓宽人们想到的行动选项。若探索与互动反复发生，便有机会积累较持久的知识、应对能力或社会联系。两个时间尺度须分别取证。",
+    "question": "护士交班后感到被认可，是否更愿尝试新的求助渠道并逐渐形成稳定的互助网络？",
+    "observe": "按班记录认可经历与当时情绪，次日登记实际尝试的求助方式，数周后复测互助对象及可获得的帮助。对照同一人在不同工作量下的变化。",
+    "boundary": "情绪改善也可能源于班次较轻。单次高兴或一次满意度评分无法表明持久资源已经形成。",
+    "related": "018,017",
+    "source": "Fredrickson，The Broaden-and-Build Theory of Positive Emotions",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15347528/",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "满意度能描述当下感觉。若要解释一次被认可怎样积累为日后可用的支持，还要看到中间的探索和新联系。",
+    "use": "安排自愿的同伴经验分享，短期看求助途径有无增加，长期看新建立的互助关系能否持续，避免强制积极表达。"
+  },
+  {
+    "id": "083",
+    "name": "言语行为理论",
+    "en": "Speech Act Theory",
+    "type": "理论",
+    "level": "个体、团队、组织",
+    "tags": "医患沟通、承诺、转诊、出院交接、语用、会话分析",
+    "mechanism": "人说出一句话时也可能在完成承诺、请求、授权等行动。分析要区分话语内容、在当时角色与制度条件下执行的行动，以及听者随后如何理解和回应。",
+    "question": "出院时一句“我们会联系您”，在医护人员和患者眼中是否都构成明确的随访承诺？",
+    "observe": "在知情同意下对交接会话去标识，编码承诺者、对象、期限、回应和补充确认。对照双方事后复述、工单归属和真实回访记录。",
+    "boundary": "若双方理解一致、任务也已派单，失访可能出在排班或号码变更。仅凭录音无法判断承诺是否履行。",
+    "related": "090,016",
+    "source": "Searle，Speech Acts: An Essay in the Philosophy of Language",
+    "url": "https://www.cambridge.org/core/books/speech-acts/D2D7B03E472C8A390ED60B86E08640E7",
+    "group": "C 健康传播、信任与互动",
+    "need": "话术相同也可能承担不同责任。若双方都记得原话却对谁应主动联系理解不同，分析言语行为比统计关键词更有用。",
+    "use": "将交接承诺改写为责任人、时限和未联系时的处理办法，请双方复述，抽查理解一致率和按期派单率。"
+  },
+  {
+    "id": "084",
+    "name": "共益企业理论",
+    "en": "Benefit Corporation / Certified B Corp",
+    "type": "视角",
+    "level": "组织、政策",
+    "tags": "社会企业、共益企业、公益目标、养老服务、使命漂移、利益相关者",
+    "mechanism": "区分特定法域的公司组织形式、第三方认证和机构自述的公益使命。研究可考察社会目标如何进入治理文件、董事会问责和预算决策，并核对受益人是否真正获益。",
+    "question": "养老服务企业面临成本上升时，哪些治理安排能帮助保留低收入老人的服务名额？",
+    "observe": "核读适用地的组织登记与认证状态，再对照章程、议事记录、预算和分收入组的名额变动。选择补贴水平相近且无认证的机构比较。",
+    "boundary": "认证存在自我选择，法律形式和认证也不能互相替代。跨地区比较须另核当地制度和补贴资格。",
+    "related": "099,060",
+    "source": "B Lab，What’s the Difference Between a Certified B Corp and a Benefit Corporation?",
+    "url": "https://www.bcorporation.net/en-us/faq/whats-difference-between-certified-b-corp-and-benefit-corporation/",
+    "group": "E 组织战略、资源与合作网络",
+    "need": "口头承诺、认证与公司形式可能独立存在。要判断公益使命能否约束预算取舍，需核对具体治理安排和执行结果。",
+    "use": "采购评审时分别核验治理文件和实际服务记录，追踪低收入名额、使用率及价格变化，避免仅凭标识加分。"
+  },
+  {
+    "id": "085",
+    "name": "精益管理理论",
+    "en": "Lean Thinking / Lean Management",
+    "type": "实践方法",
+    "level": "团队、组织",
+    "tags": "门诊、流程改进、排队、价值流、瓶颈、重复登记",
+    "mechanism": "从服务使用者的需要界定价值，沿完整流程识别等待、返工和不必要的交接。调整工序衔接和需求响应方式后持续复测，注意局部提速可能把负担转到下游。",
+    "question": "门诊取消一次重复录入后，患者总停留时间和窗口人员返工量是否一起下降？",
+    "observe": "画出患者从报到至离院的价值流图，区分处理与等待时间。按时段比较中位数、九十分位数、纠错率和下游排队情况，记录同期增员。",
+    "boundary": "不能把保护隐私或必要的核验一概当作浪费。若总耗时没有缩短，先排查瓶颈是否转移。",
+    "related": "030,092",
+    "source": "Womack 与 Jones，Lean Thinking",
+    "url": "https://www.lean.org/store/book/lean-thinking-2nd-edition/",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "科室平均处理时间看不到患者跨窗口等待和反复填报。要定位删去哪一步才真正节约时间，需要观察整条流程。",
+    "use": "选择一条高频路径试行信息一次录入、多处核用，按周复核总停留时长、窗口返工及核验差错。"
+  },
+  {
+    "id": "086",
+    "name": "有效利他理论",
+    "en": "Effective Altruism",
+    "type": "视角",
+    "level": "组织、政策、社会",
+    "tags": "卫生资源配置、公益项目、优先排序、机会成本、成本效果、健康公平",
+    "mechanism": "用证据和推理比较有限资源在不同用途下能带来的额外福祉。其排序依赖受益范围、效果可信度、未获资助时会发生什么以及如何处理不同人群的收益。",
+    "question": "公益基金新增一笔预算，用于补贴偏远居民交通还是延长社区服务时段，更能改善未满足的服务需求？",
+    "observe": "估算两种方案新增的有效服务人次、重复资助和边际成本，分别列出偏远与低收入群体受益。改变公平权重、覆盖和效果假设，检查排序是否翻转。",
+    "boundary": "排序含伦理选择，不能从单位成本推出唯一正当方案。基本权利、最低服务保障或不可比结局需单独讨论。",
+    "related": "060,064",
+    "source": "MacAskill，The Definition of Effective Altruism",
+    "url": "https://academic.oup.com/book/32430/chapter-abstract/268751648",
+    "group": "H 公共治理、协作与价值分配",
+    "need": "两个项目都能带来收益时，受益人数无法说明新增一笔资金投向哪里更值得，需要比较增量收益与放弃的机会。",
+    "use": "制作边际预算表，列明额外覆盖、公平影响及不确定性，指出哪些条件会让项目排序逆转，供资助者讨论。"
+  },
+  {
+    "id": "087",
+    "name": "具身认知理论",
+    "en": "Embodied Cognition",
+    "type": "视角",
+    "level": "个体、团队",
+    "tags": "空间认知、导诊、适老化、动作、寻路、无障碍",
+    "mechanism": "身体姿态、感知和行动条件可能参与认知过程。选择具体命题时，区分当下环境提供的感知线索、身体行动对判断的影响及把信息留在外部的策略。",
+    "question": "坐姿和站姿下，门诊患者辨认同一导向标志时为何会走向不同的通道？",
+    "observe": "在可及性测试中让参与者按可接受姿势完成等难度模拟路线，平衡任务顺序，记录视线遮挡、转身动作、首次选择和求助位置，并收集口述体验。",
+    "boundary": "字号、照明和既往熟悉度都可改变寻路结果。若只有字体清晰度起作用，应限制对身体参与的解释。",
+    "related": "091,095",
+    "source": "Wilson，Six Views of Embodied Cognition",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12613670/",
+    "group": "A 健康行为、动机与决策",
+    "need": "平面图与视力测验都难还原身体移动时看得见什么。若同一路线因姿势不同而被误读，需要观察感知和动作的配合。",
+    "use": "让不同视线高度的参与者试走同一路线，调整首个转弯处标识和遮挡物，复测首次走对比例及求助次数。"
+  },
+  {
+    "id": "088",
+    "name": "主动推理理论",
+    "en": "Active Inference",
+    "type": "理论",
+    "level": "个体",
+    "tags": "生成模型、信念更新、不确定性、信息寻求、预约平台、决策实验",
+    "mechanism": "个体依据内在生成模型推断不可直接观察的状态，也通过行动改变未来输入。策略选择既可能服务偏好，也可能通过获取信息减少不确定性，两者需要分开估计。",
+    "question": "在预约成功概率相同的情况下，为什么有人反复查看可以透露队列变化的页面？",
+    "observe": "在模拟预约任务中独立改变可获得的信息与等待成本，记录选择序列和主观概率。比较主动推理模型与简单强化学习模型的留出预测，做参数恢复。",
+    "boundary": "反复刷新也可能是习惯或界面反馈不清。若模型参数不可辨识，不能把点击次数直接当成先验精度或自由能。",
+    "related": "070,097",
+    "source": "Parr、Pezzulo 与 Friston，Active Inference: The Free Energy Principle in Mind, Brain, and Behavior",
+    "url": "https://mitpress.mit.edu/9780262045353/active-inference/",
+    "group": "A 健康行为、动机与决策",
+    "need": "只按成功概率和时间成本预测，解释不了结果不变时为何还愿意付出成本查信息。需检验信息本身有无决策价值。",
+    "use": "在模拟平台比较固定提示与可解释的进度反馈，检查无效刷新是否减少，同时观察用户能否更准确判断进度。"
+  },
+  {
+    "id": "089",
+    "name": "进化系统理论",
+    "en": "Evolutionary Systems / Organizational Evolution",
+    "type": "视角",
+    "level": "组织、组织间、社会",
+    "tags": "组织演化、变异、选择、保留、基层卫生、随访流程",
+    "mechanism": "进化系统横跨不同传统。此处取组织演化视角，解释同一任务怎样产生多个做法、哪些条件影响其留存，以及保留下来的惯例如何限制下一轮变化。",
+    "question": "同一轮基层随访改革中，哪些工作流程被其他团队沿用，哪些很快消失？",
+    "observe": "对连续多个周期的流程版本建立谱系，标出最早出现、模仿、改造和退出时点。对照团队资源、考核条件和执行成本，同时纳入被淘汰的版本。",
+    "boundary": "留存也许只因文件强制或软件锁定。若没有可选择的变体，不能把统一实施解释为优胜劣汰。",
+    "related": "077,031",
+    "source": "SAGE，Organizational Evolution（组织演化条目）",
+    "url": "https://sk.sagepub.com/ency/edvol/embed/organization/chpt/organizational-evolution",
+    "group": "L 复杂系统、突发事件与韧性",
+    "need": "只分析最终版本会漏掉早期同样可行的做法。要解释某种惯例如何占主导，必须把出现、扩散与退出分开观察。",
+    "use": "为随访改版保留版本与停用原因，复盘被放弃但在低资源团队表现好的方案，比较恢复试点后的覆盖与工时。"
+  },
+  {
+    "id": "090",
+    "name": "面子协商理论",
+    "en": "Face-Negotiation Theory",
+    "type": "理论",
+    "level": "个体、团队",
+    "tags": "医患冲突、投诉、面子维护、沟通、调解、公开回应",
+    "mechanism": "冲突双方对自我、对方与共同面子的顾虑，可能影响表达异议、回避、让步和共同解决问题的方式。权力位置、关系和情境会改变这些顾虑。",
+    "question": "同样的门诊排队争议，在公开窗口与私下面谈时，当事人为何选择不同的表达方式？",
+    "observe": "设计等候时长和补救方案相同的模拟情境，改变是否有人旁听。分别询问双方担忧、期望的解释方式，编码回避、指责与合作行为。",
+    "boundary": "公开争议也可能涉及隐私泄露或寻求旁证。不要用籍贯、国别推定个人的面子取向。",
+    "related": "083,004",
+    "source": "Oetzel 与 Ting-Toomey，Face Concerns in Interpersonal Conflict: A Cross-Cultural Empirical Test of the Face Negotiation Theory",
+    "url": "https://doi.org/10.1177/0093650203257841",
+    "group": "C 健康传播、信任与互动",
+    "need": "赔偿或等待时长接近，冲突走向仍可能不同。需要区分对尊严、对方处境和双方关系的不同顾虑。",
+    "use": "在投诉接待中提供自选私密沟通与书面说明渠道，记录当事人是否感到被尊重、诉求有无澄清及重复投诉。"
+  },
+  {
+    "id": "091",
+    "name": "可供性理论",
+    "en": "Affordance Theory",
+    "type": "理论",
+    "level": "个体、团队、组织",
+    "tags": "技术可供性、居家照护、代理预约、适老化、产品设计、家属代办、互联网复诊、老年人、操作日志、小程序、提交、技术采纳",
+    "mechanism": "环境的性质与行动者的能力、目标相遇，才形成具体的行动可能。用于数字服务时，可进一步区分客观上能做、用户发现能做、用户最终做到这三个环节。",
+    "question": "互联网医院开放了家属代办入口，为何有些照护者仍无法替老人预约？",
+    "observe": "让不同授权状态和操作经验的照护者在测试环境中完成同一任务。记录能否看到入口、能否识别用途、在哪一步被拒绝，对照权限配置和操作录像。",
+    "boundary": "如果用户已掌握全部操作，却因对平台缺少信任而拒绝使用，更适合考察采纳意愿及风险判断。",
+    "related": "011,087",
+    "source": "Gibson，The Ecological Approach to Visual Perception，第八章 The Theory of Affordances",
+    "url": "https://www.routledge.com/The-Ecological-Approach-to-Visual-Perception-Classic-Edition/Gibson/p/book/9781315740218",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "积极的使用意愿无法消除没有权限、看不懂入口或无法完成操作的障碍。需要检验特定人和具体界面的匹配。",
+    "use": "按代办授权、功能发现和操作失败分别派给权限、设计与支持团队，改版后对照首次独立完成率。"
+  },
+  {
+    "id": "092",
+    "name": "欣赏式探询理论",
+    "en": "Appreciative Inquiry",
+    "type": "实践方法",
+    "level": "团队、组织",
+    "tags": "欣赏式探究、组织发展、优势、交接班、团队改进、正向例外",
+    "mechanism": "邀请成员讲述做得好的具体时刻，找出促成成功的关系和条件，共同构想可持续的做法并试行。探询过程中谁能发言、经验如何转为规则也是研究对象。",
+    "question": "繁忙时段仍能顺利交接的病区，有哪些协作细节可以迁移到其他班次？",
+    "observe": "分别访谈交班者、接班者与新同事，重建相同事件，再查找工作量相近的失败对照。共同选出一个可复制的做法，小范围跟踪漏项和延时。",
+    "boundary": "只收集成功叙事容易忽视资源差异与不敢发声的人。保留匿名反馈和独立的差错调查渠道。",
+    "related": "085,082",
+    "source": "Cooperrider 与 Srivastva，Appreciative Inquiry in Organizational Life",
+    "url": "https://www.centerforappreciativeinquiry.net/wp-content/uploads/2012/05/APPRECIATIVE_INQUIRY_IN_Orgnizational_life.pdf",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "差错记录擅长描述哪里失败，却难呈现相同压力下某些班次如何避免出错。成功片段有助于发现未写入流程的做法。",
+    "use": "让新老员工共同复盘一次高负荷下的顺利交接，选一项可迁移做法试用，关注漏项率、额外耗时和匿名异议。"
+  },
+  {
+    "id": "093",
+    "name": "行为粘性价格与双过程宏观模型",
+    "en": "Behavioral Sticky Prices / Dual-Process Pricing",
+    "type": "模型",
+    "level": "个体、组织、社会",
+    "tags": "价格黏性、双过程、认知成本、自费体检、比价、价格惯性",
+    "mechanism": "家庭在快速判断和耗费精力的仔细计算之间切换。具有定价权的企业会考虑调价是否促使消费者重新计算，从而产生维持原价的激励。迁移到卫生服务市场须另验定价权。",
+    "question": "在可自主定价的自费体检市场，机构是否因担心老顾客重新比价而延迟调整套餐价格？",
+    "observe": "先用模拟报价实验记录调价幅度、比价点击与选择转换，再对照机构报价史、成本冲击和访谈中的定价理由。分别识别需求端反应与供给端策略。",
+    "boundary": "行政定价、年度合同或信息系统改价成本都可能造成价格不动。单次支付意愿调查无法验证宏观模型。",
+    "related": "070,094",
+    "source": "Rebelo、Santana 与 Teles，Behavioral Sticky Prices",
+    "url": "https://www.nber.org/papers/w32214",
+    "group": "F 卫生经济、激励与制度设计",
+    "need": "普通调价成本解释不了成本相近的机构为何特别担心唤起比价。若能同时观察消费者和机构决策，才值得引入双过程。",
+    "use": "在价格透明度评估中同步追踪比价、转购和机构改价频次，区分消费者反应与固定合同造成的价格稳定。"
+  },
+  {
+    "id": "094",
+    "name": "注意力基础观",
+    "en": "Attention-Based View of the Firm (ABV)",
+    "type": "视角",
+    "level": "团队、组织",
+    "tags": "医院管理、注意力分配、院务会、质量管理、绩效看板、议程设置",
+    "mechanism": "管理者能处理的议题有限。汇报规则、会议安排与信息渠道决定谁在何时接触哪些问题及解决方案，进而影响组织行动。要追踪议题从出现到获得处置的过程。",
+    "question": "医院质量看板增加复诊失约指标后，管理层是否更早讨论并投入资源处理失约？",
+    "observe": "将异常首次出现、进入看板、列入议程、讨论时长和预算批准对齐。比较风险相近但显示位置不同的指标，并追查考核规则是否同步改变。",
+    "boundary": "会议纪要篇幅不必然表示重视。若经费早在议程更新前已经指定，需考虑上级指令驱动。",
+    "related": "051,014",
+    "source": "Ocasio，Towards an Attention-Based View of the Firm",
+    "url": "https://sms.onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291097-0266%28199707%2918%3A1%20%3C187%3A%3AAID-SMJ936%3E3.0.CO%3B2-K",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "指标已经可得却一直无人处理时，要解释信息如何进入管理者视野。仅比较医院拥有的数据量难以识别这一环节。",
+    "use": "轮换质量看板的醒目位置，记录异常至首次讨论及派单的时长，并监测其他重要事项是否因而被挤出。"
+  },
+  {
+    "id": "095",
+    "name": "认知卸载理论",
+    "en": "Cognitive Offloading",
+    "type": "视角",
+    "level": "个体、团队",
+    "tags": "记忆、外部提醒、电子清单、公共卫生、随访、信息系统",
+    "mechanism": "人们通过改变外部环境来减少内部信息处理需求，例如把待办事项交给电子清单。工具可改善当下执行，也可能改变没有工具时的回忆与应对。",
+    "question": "社区护士使用自动随访清单后，能否更少漏项，又在模拟断网时找到尚未完成的任务？",
+    "observe": "采用交叉模拟任务，平衡清单使用顺序。分开记录正常使用时的漏项、查询次数和撤去提示后的回忆，另测能否使用备份流程恢复任务。",
+    "boundary": "提示消失后出错也可能来自界面突然切换。需设界面变化但信息保留的对照，不能直接推断记忆受损。",
+    "related": "008,087",
+    "source": "Risko 与 Gilbert，Cognitive Offloading",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27542527/",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "清单在场时的高准确率无法推断撤去工具后的独立执行能力。若关心系统失效风险，需要拆开即时支持与工具依赖。",
+    "use": "在演练中测试可打印任务摘要与备份流程，记录断网后恢复所需时间、遗漏与重复随访，避免在真实服务中撤掉提示。"
+  },
+  {
+    "id": "096",
+    "name": "解释水平理论",
+    "en": "Construal Level Theory (CLT)",
+    "type": "理论",
+    "level": "个体",
+    "tags": "心理距离、时间距离、健康传播、筛查预约、抽象表征、可行性、建构水平理论",
+    "mechanism": "时间、空间、社会距离与可能性会影响人表征事件的抽象程度。较远的目标更容易从意义和目的来考虑，较近的行动更容易涉及实施细节，这可形成可检验的沟通假设。",
+    "question": "社区筛查预约在下周或两个月后时，居民对强调目标意义与强调办理步骤的通知反应有何不同？",
+    "observe": "在模拟任务中交叉随机安排预约距离和文案，保持信息量、服务内容与获取难度一致。分别测感知距离、复述的抽象度和预约选择。",
+    "boundary": "未来排班不确定也会降低预约率。仅发现远期预约较少，还不能说明表征方式发生了变化。",
+    "related": "098,064",
+    "source": "Trope 与 Liberman，Construal-Level Theory of Psychological Distance",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20438233/",
+    "group": "A 健康行为、动机与决策",
+    "need": "同一建议在远期和近期得到不同反应时，可检验人们更关注目的还是步骤，避免把时间效应一概解释为意愿不足。",
+    "use": "分别测试远期说明项目意义、近期提供具体步骤的通知及反向组合，比较预约、取消和到场三个环节。"
+  },
+  {
+    "id": "097",
+    "name": "算法民间理论",
+    "en": "Algorithmic Folk Theories",
+    "type": "视角",
+    "level": "个体、社会",
+    "tags": "算法想象、推荐系统、健康科普、短视频、传播策略、平台",
+    "mechanism": "用户根据可见结果、同伴传言和个人尝试形成关于算法如何运作的解释，并据此改变行为。研究的直接对象是这些解释怎样形成、传播和被修正。",
+    "question": "健康科普作者为何相信某些词会被平台限流，这种信念如何影响他们介绍不确定性的方式？",
+    "observe": "访谈作者首次产生判断的具体经历，以去标识的草稿、发布版本和修改时间线核对。记录反例出现后作者如何更新解释，并检查平台公开规则。",
+    "boundary": "浏览量波动也可能来自受众和时段。作者的经验能支持信念研究，不能据此声称已识别推荐算法。",
+    "related": "016,011",
+    "source": "DeVito 等，How People Form Folk Theories of Social Media Feeds and What It Means for How We Study Self-Presentation",
+    "url": "https://doi.org/10.1145/3173574.3173694",
+    "group": "I 数字健康、技术使用与人工智能",
+    "need": "即使平台算法没有改变，创作者也可能因传言而调整内容。要解释这种自我审查，需要单独测量他们相信的规则。",
+    "use": "把创作者猜测与平台公开说明逐项核对，提供澄清材料后跟踪科学限定语的保留率和误解是否减少。"
+  },
+  {
+    "id": "098",
+    "name": "福格行为模型",
+    "en": "Fogg Behavior Model (FBM)",
+    "type": "模型",
+    "level": "个体",
+    "tags": "行为设计、提示、能力、动机、疫苗预约、短信、行动门槛、健康行为干预、行为改变",
+    "mechanism": "特定行为发生时，足够的动机、执行能力和及时提示需要同时到位。将动作限定为一个时点可完成的行为，才能区分没有看到提示、操作太难和不愿行动。",
+    "question": "已表示愿意预约的居民收到提醒后，缩短预约步骤还是调整发送时间更能提高当日提交率？",
+    "observe": "在获准触达的人群中，交叉比较提示时机与操作步骤。按全部分配对象计算提交率，再按送达、打开、启动和提交分析中断点，避免只统计点击者。",
+    "boundary": "若号源不足，失败来自供给约束。一次提交率也不能代表长期坚持或最终到场。",
+    "related": "003,010",
+    "source": "Stanford Behavior Design Lab，Fogg Behavior Model",
+    "url": "https://behaviordesign.stanford.edu/resources/fogg-behavior-model",
+    "group": "A 健康行为、动机与决策",
+    "need": "当目标是某一刻完成一个动作，整体态度难以定位障碍。需要看提示出现时，意愿与操作条件是否同时具备。",
+    "use": "把短信触达时间和表单长度分开测试，按发送总人数计算提交率，同时监测退订、重复提交和未到场。"
+  },
+  {
+    "id": "099",
+    "name": "多重制度逻辑理论",
+    "en": "Multiple Institutional Logics",
+    "type": "理论",
+    "level": "组织、组织间、政策",
+    "tags": "公立医院、公益性、专业逻辑、绩效考核、医保支付、DRG、DIP、支付改革",
+    "mechanism": "同一组织可能同时遵循专业、行政和市场等不同价值秩序。各套逻辑在核心决策中的地位及其行动要求是否相容，影响冲突会长期存在还是可以协调。",
+    "question": "医保按病组付费后，为什么同一套成本考核在不同科室引发不同程度的专业争议？",
+    "observe": "从预算文件、科室例会和实际争议中编码何为合格服务、谁能否决和如何裁决。比较病例结构相近科室中各项标准的重要程度及兼容性。",
+    "boundary": "若争议只随个人奖金变化，各方对服务标准并无分歧，激励解释可能更简约。不要把利益差异直接写成逻辑冲突。",
+    "related": "020,012",
+    "source": "Besharov 与 Smith，Multiple Institutional Logics in Organizations: Explaining Their Varied Nature and Implications",
+    "url": "https://doi.org/10.5465/amr.2011.0431",
+    "group": "J 制度变迁、职业场域与组织逻辑",
+    "need": "同样的激励下仍有稳定争议时，需要看各方依据什么标准判断服务是否合格，以及这些标准能否同时兑现。",
+    "use": "把争议案例按专业要求与成本约束能否兼容分类，对冲突案例试行联合复核，跟踪重复争议和处理时间。"
+  },
+  {
+    "id": "100",
+    "name": "复杂性领导力理论",
+    "en": "Complexity Leadership Theory (CLT)",
+    "type": "理论",
+    "level": "团队、组织、组织间",
+    "tags": "跨科协作、适应性领导、赋能、医院创新、急诊、组织学习、复杂性领导力",
+    "mechanism": "行政领导配置正式资源与规则，适应性互动产生新解法，使能型领导连接两者，为试验和吸收成果创造条件。三类功能可能由不同人或同一人承担。",
+    "question": "急诊高峰时一线形成的跨科协调办法，怎样从个别班次的临时做法变成正式流程？",
+    "observe": "沿时间线追踪谁首先提出、谁连接科室、谁批给试验空间和谁修改制度。用值班日志与会议记录核对，另选未被采纳的做法比较。",
+    "boundary": "如果方案从一开始就由上级完整制定，一线只负责执行，缺少互动产生新做法的证据。",
+    "related": "001,080",
+    "source": "Uhl-Bien、Marion 与 McKelvey，Complexity Leadership Theory: Shifting Leadership from the Industrial Age to the Knowledge Era",
+    "url": "https://doi.org/10.1016/j.leaqua.2007.04.002",
+    "group": "D 医院管理、职业健康与领导力",
+    "need": "只看院长风格很难说明一线办法从何产生、谁给了试验空间，以及哪个环节让临时合作进入正式制度。",
+    "use": "为跨科提案指定协调人和有限试验时段，比较从提议到试用、从试用到采纳的比例及失败原因。"
+  }
+]</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const guides = {
+  "A 健康行为、动机与决策": [
+    "居民愿不愿做、能不能做、为何继续或放弃？",
+    "先核清服务机会和行为发生的时点。用 003 找障碍，098 检验一次行动，010 解释撤去奖励后的维持。重复选择涉及反馈学习时再看 070 或 088。",
+    "触达和行动日志、选择实验、连续访谈。区分意向、首次完成、长期维持。"
+  ],
+  "B 社会支持、照护与共同体": [
+    "谁在提供照护，谁能得到支持，谁有权改变安排？",
+    "若要解释可调动的帮助，查 078。只因有人在旁就感觉负担较轻，查 049。关注无偿劳动和决策权的分布，读 047。共同制定服务方案可从 015 切入。",
+    "关系网络、照护时间日记、双方叙述、退出者访谈。照护总量要和不同成员承担的份额分开。"
+  ],
+  "C 健康传播、信任与互动": [
+    "同一条信息为什么会引发不同判断、承诺和行动？",
+    "危机责任归因查 004，长期组织声誉看 053，面对信息不对称时的可信承诺查 019。若争议出在一句话到底承诺了什么，看 083，担心当众难堪则看 090。",
+    "固定事实的情境实验、会话转写、公开通报及受众回应。阅读量和信任变化应分开测量。"
+  ],
+  "D 医院管理、职业健康与领导力": [
+    "为何相同的人力、工作量和制度带来不同的团队表现？",
+    "工作压力与支持看 017，损失连续累积看 018。追问决策由谁推动看 014 或 051，议题能否进入管理者视野看 094。一线创新如何制度化看 100。",
+    "排班、分时段工时、例会记录、资源变化与流程观察。区分职工个体体验、团队特征和医院绩效。"
+  ],
+  "E 组织战略、资源与合作网络": [
+    "机构为何能转型，合作资源如何变成持续服务？",
+    "面对环境变化如何重构能力看 009，现有人员设备如何组合看 052。两家机构为何结盟看 076，追问价值链上谁既竞争又互补看 063。",
+    "资源清单、联盟协议、实际调度和业务分布。比较已启动与中途退出的项目，核对新增服务有无挤占原有服务。"
+  ],
+  "F 卫生经济、激励与制度设计": [
+    "怎样付费、订约和分配权利会改变各方选择？",
+    "外包还是自建可用 021。目标不一致且努力难观察看 023。给定规则分析策略互动看 026，反过来为目标设计规则看 025。价格惯性要先确认机构有定价权。",
+    "支付规则、合同、稽核抽样、成本和各方策略。明确参与者知道什么、能选择什么，以及什么结果可核验。"
+  ],
+  "G 卫生政策过程与基层执行": [
+    "政策何时进入议程，发文后为何执行不同？",
+    "议程窗口查 057，长期联盟竞争查 058，长时段突变查 059。执行时区分考核逐级传导 071、一线裁量 073 和多部门权威分割 075。",
+    "留有日期的文本、预算序列、责任书、执行个案。政策发布、正式生效和实际启动可能不在同一天。"
+  ],
+  "H 公共治理、协作与价值分配": [
+    "跨部门如何协作，谁决定优先事项并修订规则？",
+    "流程断点查 027，平等协商查 029，谁设计协作规则查 034。地方试验如何推动上级修订看 033。关注共同认定的价值看 060，比较边际公益收益看 086。",
+    "联席会议、互认协议、服务全流程、各群体收益与成本。避免以开会次数代替履约和权力分配。"
+  ],
+  "I 数字健康、技术使用与人工智能": [
+    "数字工具怎样改变行为、组织分工和责任？",
+    "意愿与使用落差查 011，能否完成动作查 091，团队如何改造用法查 050。自动化与技能变化看 008，能否人工纠偏看 081，智能体能自行做什么看 067。",
+    "权限矩阵、脱敏操作日志、模拟任务和独立复核。登录不等于亲自使用，人工确认不等于有效监督。"
+  ],
+  "J 制度变迁、职业场域与组织逻辑": [
+    "机构为什么趋同，谁又有能力打破惯例？",
+    "组织采用相似结构看 020，冲突来自多套正当性标准看 099。专业地位和资本转换看 036，既有规则受到挑战看 037，推动规则改写的行动者看 065。",
+    "章程版本、行业标准、争议案例、岗位变动和失败的改革。区分正式采纳与工作实践改变。"
+  ],
+  "K 社会结构、空间与权力关系": [
+    "社会分类、流动性与空间安排怎样塑造就医体验？",
+    "关注谁定义“不配合”看 038。制度地图和实际路径错位看 042。照护双方依赖关系的历史变化看 041。关注人、设施和其他物种共同生成环境问题看 048。",
+    "档案、田野观察、路线跟访、历史叙事和不同主体的异议。说明解释传统和适用场域，不把概念直接改作单题量表。"
+  ],
+  "L 复杂系统、突发事件与韧性": [
+    "局部变化怎样扩散，冲击过后哪些做法会留下？",
+    "日常相互反馈看 001，事件强度及跨层传播看 013，核心服务承压与恢复看 028。长期比较多个流程版本的去留看 089。005 可探索隐含模式，原始理论归属待辨。",
+    "跨机构事件序列、服务基线、恢复轨迹与版本记录。检验普通容量不足、季节性和强制性制度切换。"
+  ]
+};
+const items = JSON.parse($('data').textContent);
+const index = new Map(items.map(c => [c.id, c]));
+const mobile = matchMedia('(max-width:980px)');
+const norm = value => String(value || '').normalize('NFKC').toLowerCase().trim();
+const compact = value => norm(value).replace(/[\s·.\-–—_/()]+/g,'');
+const corpus = items.map(c => ({
+  card:c, levels:c.level.split('、').map(s=>s.trim()),
+  fields:[c.name,c.en,c.tags,c.group,c.source,c.question,c.mechanism,c.need,c.use,c.observe,c.boundary].map(compact),
+  shortWords:new Set([c.name,c.en,c.tags,c.source,c.question,c.mechanism,c.need,c.use,c.observe,c.boundary].flatMap(v=>norm(v).match(/[a-z]+/g)||[]))
+}));
+let first = index.get('003') || items[0], second = null, pairing = false, results = [];
+const node = (tag, cls, value) => {
+  const n = document.createElement(tag);
+  if (cls) n.className=cls;
+  if (value != null) n.textContent=value;
+  return n;
+};
+function button(label,cls,action) {
+  const b=node('button',cls,label);
+  b.type='button'; b.addEventListener('click',action);
+  return b;
+}
+function options(key,values) {
+  for (const v of new Set(values.filter(Boolean))) $(key).add(new Option(v,v));
+}
+options('group',items.map(c=>c.group).sort());
+options('level',corpus.flatMap(o=>o.levels));
+options('type',items.map(c=>c.type));
+$('edition').textContent=items.length+' 张研究卡片  ·  离线检索';
+function filtered() {
+  const terms=norm($('query').value).split(/[\s,、;，；]+/).filter(Boolean);
+  const ids=new Set(terms.filter(v=>/^\d{1,3}$/.test(v)).map(v=>v.padStart(3,'0')));
+  const words=terms.filter(v=>!/^\d{1,3}$/.test(v)&&compact(v));
+  const group=$('group').value, level=$('level').value, type=$('type').value;
+  return corpus.filter(({card:c,levels,fields,shortWords})=>
+    (!group||c.group===group) && (!level||levels.includes(level)) && (!type||c.type===type) &&
+    (!ids.size||ids.has(c.id)) && words.every(w=>/^[a-z]{1,3}$/.test(w)?shortWords.has(w):fields.some(f=>f.includes(compact(w))))
+  ).map(o=>o.card);
+}
+function reset() {
+  for(const id of ['query','group','level','type']) $(id).value='';
+  renderList(true);
+}
+function browse(show) {
+  document.body.classList.toggle('browsing',show && mobile.matches);
+  $('mobileMenu').setAttribute('aria-expanded',String(show && mobile.matches));
+  $('mobileMenu').textContent=show && mobile.matches?'返回阅读':'检索目录';
+  if(show) $('query').focus(); else $('reader').focus({preventScroll:true});
+}
+function select(c,plus=false) {
+  if(c===first && pairing) { $('message').textContent='已选中该卡，请选择另一张。'; return }
+  if((pairing||plus||second) && c!==first) second=c;
+  else { first=c; second=null }
+  pairing=false;
+  update();
+}
+function jump(c) {
+  first=c; second=null; pairing=false;
+  if(!filtered().includes(c)) reset();
+  update();
+  $('list').querySelector('.current')?.scrollIntoView({block:'nearest'});
+}
+function renderList(top=false) {
+  results=filtered();
+  const groups=$('group').value ? [$('group').value] : Array.from(new Set([first.group,...(second?[second.group]:[])]));
+  $('groupTitle').textContent='同类理论怎么选 · '+groups.join(' / ');
+  const box=$('groupInfo');
+  box.replaceChildren();
+  for(const name of groups) {
+    const [q,reason,materials]=guides[name];
+    box.append(node('p','',q),node('p','',reason),node('p','read','取证建议　'+materials));
+  }
+  $('count').textContent=results.length+' / '+items.length+' 条';
+  $('tip').textContent=pairing?'请选另一张卡片':second?'选择条目替换右栏':'多编号用空格分隔';
+  const fragment=document.createDocumentFragment(), scroll=$('list').scrollTop;
+  for(const c of results) {
+    const line=node('li',c===first?'current':c===second?'partner':'');
+    const pick=button('','pick',()=>select(c));
+    pick.append(node('span','num',c.id),node('span','',c.name));
+    if(c===first) pick.setAttribute('aria-current','true');
+    if(c===first && pairing) pick.disabled=true;
+    line.append(pick);
+    if(c!==first) {
+      const label=c===second?'退出对比':'将'+c.name+'与'+first.name+'对比';
+      const b=button(c===second?'×':'＋','pair',()=>c===second?endPair():select(c,true));
+      b.title=label; b.setAttribute('aria-label',label); line.append(b);
+    }
+    fragment.append(line);
+  }
+  if(!results.length) {
+    const empty=node('li','empty');
+    empty.append(node('p','','没有匹配的条目。请试试更短的关键词或取消部分筛选。'),button('清空筛选','quiet',()=>{reset();$('query').focus()}));
+    fragment.append(empty);
+  }
+  $('list').replaceChildren(fragment);
+  $('list').scrollTop=top?0:scroll;
+}
+function heading(c,cell) {
+  const kicker=node('p','kicker');
+  kicker.append(node('span','badge',c.id),node('span','',c.group));
+  const meta=node('p','meta');
+  meta.append(node('span','kind',c.type),node('span','','分析层次  '+c.level));
+  cell.append(kicker,node('h2','',c.name),node('p','en',c.en),meta,node('p','tags',c.tags));
+}
+function source(c,cell) {
+  cell.append(node('p','',c.source || '需核对原始出处。'));
+  if (!c.url) return;
+  let url;
+  try { url=new URL(c.url) } catch { return }
+  if(url.protocol!=='https:' || url.username || url.password) return;
+  const a=node('a','','查看来源 · '+url.hostname+' ↗');
+  a.href=url.href; a.target='_blank'; a.rel='noopener noreferrer';
+  cell.append(a);
+}
+function related(c,cell) {
+  const links=node('div','links');
+  for (const id of c.related.split(',')) {
+    const other=index.get(id.trim());
+    if(other) links.append(button(other.id+'  '+other.name,'',()=>jump(other)));
+  }
+  cell.append(links);
+}
+function renderCards() {
+  const active=second?[first,second]:[first], box=$('cards');
+  box.replaceChildren(); box.classList.toggle('double',!!second);
+  function band(cls,label,content) {
+    const row=node('section','band '+cls);
+    for (const c of active) {
+      const cell=node('div');
+      if (label) {
+        const h=node('h3','',label);
+        if(second) h.prepend(node('span','sr',c.name+' '));
+        cell.append(h);
+      }
+      if (typeof content==='function') content(c,cell);
+      else cell.append(node('p','',c[content]));
+      row.append(cell);
+    }
+    box.append(row);
+  }
+  band('head','',heading);
+  band('body','核心机制','mechanism');
+  band('body accent need','必要性 · 为何选它','need');
+  band('body accent','实用性 · 如何用它','use');
+  band('body question','研究问题示例','question');
+  band('body','观察与取证','observe');
+  band('body','解释边界与竞争解释','boundary');
+  band('body source','文献线索',source);
+  band('body related','关联阅读',related);
+  $('hint').hidden=!pairing;
+  $('hint').textContent='已选 '+first.id+' '+first.name+'。请在目录中选择另一张卡片。';
+  $('swap').hidden=!second;
+  $('compare').textContent=pairing?'取消选择':second?'退出对比':'开始对比';
+  $('message').textContent=active.map(c=>c.id+' '+c.name).join(' 对比 ');
+}
+function update() {
+  renderList(); renderCards(); browse(false); $('reader').scrollTop=0;
+}
+function endPair() { pairing=false; second=null; update() }
+$('compare').onclick=()=>{
+  if(second||pairing) return endPair();
+  pairing=true; renderList(); renderCards(); browse(true);
+  $('query').select();
+};
+$('swap').onclick=()=>{ if(second) { [first,second]=[second,first]; update() } };
+$('mobileMenu').onclick=()=>browse(!document.body.classList.contains('browsing'));
+$('closeMenu').onclick=()=>browse(false);
+$('clear').onclick=()=>{reset(); $('query').focus()};
+$('query').oninput=()=>renderList(true);
+for (const key of ['level','type','group']) $(key).onchange=()=>renderList(true);
+$('query').onkeydown=e=>{
+  if(e.isComposing) return;
+  if(e.key==='Enter') {
+    const next=results.find(c=>!(pairing||second)||c!==first);
+    if(next) select(next);
+  }
+  if(e.key==='ArrowDown') { e.preventDefault(); $('list').querySelector('.pick:not(:disabled)')?.focus() }
+};
+$('list').onkeydown=e=>{
+  if(!['ArrowUp','ArrowDown'].includes(e.key)) return;
+  const buttons=Array.from($('list').querySelectorAll('.pick:not(:disabled)'));
+  const i=buttons.indexOf(e.target);
+  if(i<0) return;
+  e.preventDefault();
+  if(i===0 && e.key==='ArrowUp') $('query').focus();
+  else buttons[i+(e.key==='ArrowDown'?1:-1)]?.focus();
+};
+document.addEventListener('keydown',e=>{
+  if(e.isComposing||e.altKey||e.ctrlKey||e.metaKey) return;
+  if(e.key==='/' && !e.target.matches('input,select')) { e.preventDefault(); browse(true); $('query').select() }
+  if(e.key==='Escape') {
+    if(e.target===$('query') && $('query').value) return;
+    if(document.body.classList.contains('browsing')) browse(false);
+    else if(pairing||second) endPair();
+  }
+});
+mobile.addEventListener('change',()=>browse(false));
+renderList(); renderCards();
+</script>
+</body>
+</html>
